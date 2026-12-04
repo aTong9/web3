@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T22:10:59.990Z",
-  "asOfDate": "2026-12-03",
+  "updatedAt": "2026-12-04T11:36:04.515Z",
+  "asOfDate": "2026-12-04",
   "markets": [
     {
       "id": "sp500",
@@ -9,11 +9,21 @@
       "dailyMove": -0.04,
       "dailyAttribution": {
         "alignment": "diverging",
-        "netContribution": 0.16,
+        "netContribution": 0.19,
         "alignedDrivers": 0,
         "totalDrivers": 3
       },
       "drivers": [
+        {
+          "chain": "黄金—股票状态链",
+          "driver": "黄金策略指数",
+          "driverMove": 2.29,
+          "driverZ": 0.92,
+          "correlation": 0.52,
+          "contribution": 0.22,
+          "effect": "tailwind",
+          "text": "黄金策略指数上涨 2.29%（+0.92σ），结合当前ρ 0.52，对标普500的共振贡献+0.22"
+        },
         {
           "chain": "原油—美股增长链",
           "driver": "WTI原油",
@@ -33,28 +43,18 @@
           "contribution": 0.19,
           "effect": "tailwind",
           "text": "VIX波动率下跌 4.57%（-0.43σ），结合当前ρ -0.89，对标普500的共振贡献+0.19"
-        },
-        {
-          "chain": "信用利差—美股链",
-          "driver": "美国高收益利差",
-          "driverMove": -3,
-          "driverZ": -0.54,
-          "correlation": -0.73,
-          "contribution": 0.19,
-          "effect": "tailwind",
-          "text": "美国高收益利差下跌 3.00bp（-0.54σ），结合当前ρ -0.73，对标普500的共振贡献+0.19"
         }
       ]
     },
     {
       "id": "nasdaq",
       "name": "纳斯达克综合",
-      "date": "2026-12-02",
-      "dailyMove": -0.45,
+      "date": "2026-12-03",
+      "dailyMove": 0.34,
       "dailyAttribution": {
-        "alignment": "diverging",
-        "netContribution": 0.23,
-        "alignedDrivers": 1,
+        "alignment": "confirming",
+        "netContribution": 0.32,
+        "alignedDrivers": 2,
         "totalDrivers": 3
       },
       "drivers": [
@@ -81,24 +81,24 @@
         {
           "chain": "全球股指广度—科技股链",
           "driver": "全球股指参与率（剔除纳指）",
-          "driverMove": -26.67,
-          "driverZ": -0.68,
+          "driverMove": -10,
+          "driverZ": -0.27,
           "correlation": 0.45,
-          "contribution": -0.15,
+          "contribution": -0.06,
           "effect": "headwind",
-          "text": "全球股指参与率（剔除纳指）下跌 26.67点（-0.68σ），结合当前ρ 0.45，对纳斯达克综合的共振贡献-0.15"
+          "text": "全球股指参与率（剔除纳指）下跌 10.00点（-0.27σ），结合当前ρ 0.45，对纳斯达克综合的共振贡献-0.06"
         }
       ]
     },
     {
       "id": "shanghai",
       "name": "上证综指",
-      "date": "2026-12-03",
-      "dailyMove": -0.1,
+      "date": "2026-12-04",
+      "dailyMove": -1.24,
       "dailyAttribution": {
-        "alignment": "insufficient",
-        "netContribution": 0.06,
-        "alignedDrivers": 1,
+        "alignment": "diverging",
+        "netContribution": 0.2,
+        "alignedDrivers": 0,
         "totalDrivers": 2
       },
       "drivers": [
@@ -115,12 +115,12 @@
         {
           "chain": "全球股指广度—A股链",
           "driver": "全球股指参与率（剔除上证综指）",
-          "driverMove": -40,
-          "driverZ": -1.01,
-          "correlation": 0.16,
-          "contribution": -0.07,
-          "effect": "headwind",
-          "text": "全球股指参与率（剔除上证综指）下跌 40.00点（-1.01σ），结合当前ρ 0.16，对上证综指的共振贡献-0.07"
+          "driverMove": 35,
+          "driverZ": 0.84,
+          "correlation": 0.17,
+          "contribution": 0.07,
+          "effect": "tailwind",
+          "text": "全球股指参与率（剔除上证综指）上涨 35.00点（+0.84σ），结合当前ρ 0.17，对上证综指的共振贡献+0.07"
         }
       ]
     }
@@ -190,15 +190,6 @@
       "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
     },
     {
-      "title": "科技股—BTC链",
-      "left": "nasdaq",
-      "right": "btc",
-      "status": "confirming",
-      "strength": "strong",
-      "signal": 0.53,
-      "interpretation": "纳指与BTC收益相关性"
-    },
-    {
       "title": "中国—港股链",
       "left": "shanghai",
       "right": "hangseng",
@@ -251,6 +242,15 @@
       "strength": "medium",
       "signal": 0.44,
       "interpretation": "六大股指上涨参与率变化与标普后续收益关系；不是美股成分股上涨家数"
+    },
+    {
+      "title": "科技股—BTC链",
+      "left": "nasdaq",
+      "right": "btc",
+      "status": "confirming",
+      "strength": "medium",
+      "signal": 0.43,
+      "interpretation": "纳指与BTC收益相关性"
     },
     {
       "title": "原油—美股增长链",
@@ -343,6 +343,24 @@
       "interpretation": "USD/JPY与纳指收益相关性；正相关更符合典型套息风险偏好"
     },
     {
+      "title": "政策路径差—科技股链",
+      "left": "policygap",
+      "right": "nasdaq",
+      "status": "diverging",
+      "strength": "weak",
+      "signal": 0.19,
+      "interpretation": "2Y−EFFR差值变化与纳指后续收益关系"
+    },
+    {
+      "title": "全球股指广度—A股链",
+      "left": "globalbreadth_ex_shanghai",
+      "right": "shanghai",
+      "status": "confirming",
+      "strength": "weak",
+      "signal": 0.17,
+      "interpretation": "全球股指参与率变化与上证综指后续收益关系"
+    },
+    {
       "title": "10Y期限溢价—纳指链",
       "left": "termpremium10y",
       "right": "nasdaq",
@@ -370,33 +388,6 @@
       "interpretation": "USD/CNY与上证综指收益关系"
     },
     {
-      "title": "政策路径差—科技股链",
-      "left": "policygap",
-      "right": "nasdaq",
-      "status": "diverging",
-      "strength": "weak",
-      "signal": 0.16,
-      "interpretation": "2Y−EFFR差值变化与纳指后续收益关系"
-    },
-    {
-      "title": "全球股指广度—A股链",
-      "left": "globalbreadth_ex_shanghai",
-      "right": "shanghai",
-      "status": "confirming",
-      "strength": "weak",
-      "signal": 0.16,
-      "interpretation": "全球股指参与率变化与上证综指后续收益关系"
-    },
-    {
-      "title": "5Y5Y通胀预期—科技股链",
-      "left": "forwardinflation5y5y",
-      "right": "nasdaq",
-      "status": "diverging",
-      "strength": "weak",
-      "signal": 0.16,
-      "interpretation": "5Y5Y远期通胀预期变化与纳指后续收益关系"
-    },
-    {
       "title": "预期短率成分—标普500链",
       "left": "expectedrate10y",
       "right": "sp500",
@@ -406,6 +397,15 @@
       "interpretation": "10Y恒定期限收益率减Kim–Wright期限溢价的透明代理；不是可直接观测的政策预期"
     },
     {
+      "title": "5Y5Y通胀预期—科技股链",
+      "left": "forwardinflation5y5y",
+      "right": "nasdaq",
+      "status": "diverging",
+      "strength": "weak",
+      "signal": 0.15,
+      "interpretation": "5Y5Y远期通胀预期变化与纳指后续收益关系"
+    },
+    {
       "title": "铜—美股增长链",
       "left": "copper",
       "right": "sp500",
@@ -413,15 +413,6 @@
       "strength": "weak",
       "signal": 0.14,
       "interpretation": "铜价与标普500收益关系；需区分供给扰动"
-    },
-    {
-      "title": "通胀预期—科技股链",
-      "left": "breakeven10y",
-      "right": "nasdaq",
-      "status": "dormant",
-      "strength": "weak",
-      "signal": 0.12,
-      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
     },
     {
       "title": "SOFR−EFFR—美股链",
@@ -451,13 +442,13 @@
       "interpretation": "美元广义指数与标普500收益相关性"
     },
     {
-      "title": "美联储资产—科技股流动性链",
-      "left": "fedassets",
+      "title": "通胀预期—科技股链",
+      "left": "breakeven10y",
       "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
-      "signal": 0.1,
-      "interpretation": "美联储总资产周变化与纳指后续收益关系"
+      "signal": 0.11,
+      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
     },
     {
       "title": "美联储资产—美股流动性链",
@@ -469,13 +460,22 @@
       "interpretation": "美联储总资产周变化与标普500收益的共振和领先统计"
     },
     {
-      "title": "SOFR−EFFR—科技股链",
-      "left": "fundingspread",
+      "title": "美联储资产—科技股流动性链",
+      "left": "fedassets",
       "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
       "signal": 0.09,
-      "interpretation": "SOFR−EFFR差值变化与纳指后续收益关系"
+      "interpretation": "美联储总资产周变化与纳指后续收益关系"
+    },
+    {
+      "title": "准备金—科技股链",
+      "left": "reserves",
+      "right": "nasdaq",
+      "status": "dormant",
+      "strength": "weak",
+      "signal": -0.09,
+      "interpretation": "银行准备金周变化与纳指后续收益关系"
     },
     {
       "title": "准备金—美股链",
@@ -523,13 +523,13 @@
       "interpretation": "独立官方周度压力指标；零为长期正常水平，正值代表高于平均的金融压力，按发布日期后移后参与检验"
     },
     {
-      "title": "准备金—科技股链",
-      "left": "reserves",
+      "title": "SOFR−EFFR—科技股链",
+      "left": "fundingspread",
       "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
-      "signal": -0.05,
-      "interpretation": "银行准备金周变化与纳指后续收益关系"
+      "signal": 0.06,
+      "interpretation": "SOFR−EFFR差值变化与纳指后续收益关系"
     },
     {
       "title": "金融条件—美股链",
