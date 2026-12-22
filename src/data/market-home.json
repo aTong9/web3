@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:29:19.341Z",
+  "updatedAt": "2026-12-22T03:59:17.560Z",
   "transmissionChains": [
     {
       "group": "加密内部轮动",
@@ -25,21 +25,21 @@
         "short": {
           "value": 0.92,
           "samples": 20,
-          "ciLow": 0.81,
+          "ciLow": 0.8,
           "ciHigh": 0.97,
           "pValue": 0
         },
         "medium": {
           "value": 0.91,
           "samples": 60,
-          "ciLow": 0.86,
-          "ciHigh": 0.95,
+          "ciLow": 0.85,
+          "ciHigh": 0.94,
           "pValue": 0
         },
         "long": {
           "value": 0.91,
           "samples": 120,
-          "ciLow": 0.88,
+          "ciLow": 0.87,
           "ciHigh": 0.94,
           "pValue": 0
         }
@@ -50,19 +50,19 @@
       "predictive": {
         "horizon": 5,
         "overlapping": false,
-        "value": 0.11,
+        "value": 0.1,
         "samples": 260,
-        "ciLow": -0.01,
-        "ciHigh": 0.23,
-        "pValue": 0.085148,
-        "qValue": 0.493858,
+        "ciLow": -0.02,
+        "ciHigh": 0.22,
+        "pValue": 0.091594,
+        "qValue": 0.406131,
         "evidence": "uncertain"
       },
       "shock": {
         "tail": "upper10pct",
         "horizon": 5,
         "threshold": 0.032916,
-        "currentMove": 0.009805,
+        "currentMove": -0.004095,
         "triggered": false,
         "eventSamples": 52,
         "controlSamples": 468,
@@ -71,14 +71,14 @@
         "liftPct": 2.35,
         "medianOutcome": 0.007344,
         "pValue": 0.747808,
-        "qValue": 0.902412,
+        "qValue": 0.917369,
         "evidence": "uncertain"
       },
       "lowerShock": {
         "tail": "lower10pct",
         "horizon": 5,
         "threshold": -0.029755,
-        "currentMove": 0.009805,
+        "currentMove": -0.004095,
         "triggered": false,
         "eventSamples": 52,
         "controlSamples": 468,
@@ -87,7 +87,7 @@
         "liftPct": 2.35,
         "medianOutcome": 0.004947,
         "pValue": 0.747808,
-        "qValue": 0.902412,
+        "qValue": 0.917369,
         "evidence": "uncertain"
       },
       "strength": "strong",
@@ -109,30 +109,30 @@
       "expectedSign": "negative",
       "signal": -0.9,
       "windows": {
-        "short": -0.93,
+        "short": -0.92,
         "medium": -0.9,
         "long": -0.87
       },
       "statistics": {
         "short": {
-          "value": -0.93,
+          "value": -0.92,
           "samples": 20,
           "ciLow": -0.97,
-          "ciHigh": -0.83,
+          "ciHigh": -0.81,
           "pValue": 0
         },
         "medium": {
           "value": -0.9,
           "samples": 60,
           "ciLow": -0.94,
-          "ciHigh": -0.84,
+          "ciHigh": -0.83,
           "pValue": 0
         },
         "long": {
           "value": -0.87,
           "samples": 120,
           "ciLow": -0.91,
-          "ciHigh": -0.82,
+          "ciHigh": -0.81,
           "pValue": 0
         }
       },
@@ -142,44 +142,44 @@
       "predictive": {
         "horizon": 5,
         "overlapping": false,
-        "value": 0,
+        "value": -0.07,
         "samples": 260,
-        "ciLow": -0.12,
-        "ciHigh": 0.12,
-        "pValue": 0.996369,
-        "qValue": 0.996369,
+        "ciLow": -0.19,
+        "ciHigh": 0.05,
+        "pValue": 0.243647,
+        "qValue": 0.487294,
         "evidence": "uncertain"
       },
       "shock": {
         "tail": "upper10pct",
         "horizon": 5,
-        "threshold": 0.08364,
-        "currentMove": -0.064173,
+        "threshold": 0.083947,
+        "currentMove": -0.146712,
         "triggered": false,
         "eventSamples": 51,
         "controlSamples": 451,
-        "eventUpRatePct": 60.78,
-        "baselineUpRatePct": 62.53,
-        "liftPct": -1.75,
-        "medianOutcome": 0.004202,
-        "pValue": 0.806852,
-        "qValue": 0.933889,
+        "eventUpRatePct": 49.02,
+        "baselineUpRatePct": 63.41,
+        "liftPct": -14.39,
+        "medianOutcome": -0.003181,
+        "pValue": 0.044827,
+        "qValue": 0.57602,
         "evidence": "uncertain"
       },
       "lowerShock": {
         "tail": "lower10pct",
         "horizon": 5,
-        "threshold": -0.081328,
-        "currentMove": -0.064173,
-        "triggered": false,
+        "threshold": -0.074663,
+        "currentMove": -0.146712,
+        "triggered": true,
         "eventSamples": 51,
         "controlSamples": 451,
-        "eventUpRatePct": 56.86,
-        "baselineUpRatePct": 62.97,
-        "liftPct": -6.11,
-        "medianOutcome": 0.005973,
-        "pValue": 0.393317,
-        "qValue": 0.802623,
+        "eventUpRatePct": 64.71,
+        "baselineUpRatePct": 61.64,
+        "liftPct": 3.07,
+        "medianOutcome": 0.009502,
+        "pValue": 0.668635,
+        "qValue": 0.905621,
         "evidence": "uncertain"
       },
       "strength": "strong",
@@ -201,16 +201,16 @@
       "expectedSign": "negative",
       "signal": -0.88,
       "windows": {
-        "short": -0.93,
+        "short": -0.92,
         "medium": -0.88,
         "long": -0.84
       },
       "statistics": {
         "short": {
-          "value": -0.93,
+          "value": -0.92,
           "samples": 20,
           "ciLow": -0.97,
-          "ciHigh": -0.82,
+          "ciHigh": -0.81,
           "pValue": 0
         },
         "medium": {
@@ -223,8 +223,8 @@
         "long": {
           "value": -0.84,
           "samples": 120,
-          "ciLow": -0.88,
-          "ciHigh": -0.77,
+          "ciLow": -0.89,
+          "ciHigh": -0.78,
           "pValue": 0
         }
       },
@@ -239,14 +239,14 @@
         "ciLow": -0.08,
         "ciHigh": 0.17,
         "pValue": 0.459072,
-        "qValue": 0.739616,
+        "qValue": 0.668652,
         "evidence": "uncertain"
       },
       "shock": {
         "tail": "upper10pct",
         "horizon": 5,
         "threshold": 0.094118,
-        "currentMove": -0.064173,
+        "currentMove": -0.146712,
         "triggered": false,
         "eventSamples": 52,
         "controlSamples": 468,
@@ -255,15 +255,15 @@
         "liftPct": 6.84,
         "medianOutcome": 0.008105,
         "pValue": 0.337031,
-        "qValue": 0.771721,
+        "qValue": 0.756527,
         "evidence": "uncertain"
       },
       "lowerShock": {
         "tail": "lower10pct",
         "horizon": 5,
         "threshold": -0.079638,
-        "currentMove": -0.064173,
-        "triggered": false,
+        "currentMove": -0.146712,
+        "triggered": true,
         "eventSamples": 52,
         "controlSamples": 468,
         "eventUpRatePct": 61.54,
@@ -271,7 +271,7 @@
         "liftPct": 0.43,
         "medianOutcome": 0.011937,
         "pValue": 0.951874,
-        "qValue": 0.986112,
+        "qValue": 0.976217,
         "evidence": "uncertain"
       },
       "strength": "strong",
@@ -279,60 +279,60 @@
     }
   ],
   "marketBrief": {
-    "asOfDate": "2026-12-18",
+    "asOfDate": "2026-12-22",
     "disclaimer": "归因是共振线索，不是已证明的单一因果；方向展望仅为低至中置信度情景。",
     "regime": {
-      "title": "信用条件收紧",
-      "summary": "全球风险压力共振-0.12σ（单日变化下跌 0.24点），圣路易斯联储金融压力-0.22（零以上为高于历史平均）；10Y–2Y曲线正斜率19bp，10Y–3M正斜率59bp；2Y−EFFR政策路径差+57bp；5Y5Y通胀预期2.15%；新兴市场HY收益率9.34%；SOFR−EFFR资金压力差+4bp。"
+      "title": "美元流动性偏紧",
+      "summary": "全球风险压力共振-0.64σ（单日变化上涨 0.41点），圣路易斯联储金融压力-0.22（零以上为高于历史平均）；10Y–2Y曲线正斜率17bp，10Y–3M正斜率57bp；2Y−EFFR政策路径差+67bp；5Y5Y通胀预期2.17%；新兴市场HY收益率9.33%；SOFR−EFFR资金压力差+4bp。"
     },
     "rateRegime": {
-      "title": "期限溢价主导长端利率",
+      "title": "长端利率波动有限",
       "dominant": "term-premium",
-      "yieldMoveBp": 6,
+      "yieldMoveBp": -1,
       "termPremiumMoveBp": -2.12,
-      "expectedRateMoveBp": -2,
-      "summary": "10Y收益率最近观测变化上涨 6.00bp；Kim–Wright期限溢价变化下跌 2.12bp，收益率减期限溢价得到的预期短率成分代理变化下跌 2.00bp。分量发布日期不同，归因只比较方向和相对幅度，不要求机械相加。"
+      "expectedRateMoveBp": -1,
+      "summary": "10Y收益率最近观测变化下跌 1.00bp；Kim–Wright期限溢价变化下跌 2.12bp，收益率减期限溢价得到的预期短率成分代理变化下跌 1.00bp。分量发布日期不同，归因只比较方向和相对幅度，不要求机械相加。"
     },
     "breadth": {
-      "title": "市场参与度分化",
-      "summary": "最近交易日有数据的六大股指跟踪池中33%上涨，股票/商品/加密十项风险跟踪池中60%上涨；5日参与率分别持平 0.00点、上涨 15.56点。这是跟踪标的参与率，不是交易所成分股涨跌家数。"
+      "title": "上涨参与广泛",
+      "summary": "最近交易日有数据的六大股指跟踪池中100%上涨，股票/商品/加密十项风险跟踪池中60%上涨；5日参与率分别上涨 33.33点、上涨 4.44点。这是跟踪标的参与率，不是交易所成分股涨跌家数。"
     },
     "markets": [
       {
         "id": "sp500",
         "name": "标普500",
-        "date": "2026-12-16",
-        "dailyMove": 1.17,
+        "date": "2026-12-18",
+        "dailyMove": 1.46,
         "drivers": [
           {
             "chain": "VIX—美股去杠杆链",
             "driver": "VIX波动率",
-            "driverMove": -6.42,
-            "driverZ": -0.6,
+            "driverMove": -14.67,
+            "driverZ": -1.15,
             "correlation": -0.9,
-            "contribution": 0.26,
+            "contribution": 0.47,
             "effect": "tailwind",
-            "text": "VIX波动率下跌 6.42%（-0.60σ），结合当前ρ -0.90，对标普500的共振贡献+0.26"
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.90，对标普500的共振贡献+0.47"
           },
           {
             "chain": "信用利差—美股链",
             "driver": "美国高收益利差",
-            "driverMove": -2,
-            "driverZ": -0.49,
-            "correlation": -0.76,
-            "contribution": 0.18,
+            "driverMove": -6,
+            "driverZ": -0.88,
+            "correlation": -0.79,
+            "contribution": 0.33,
             "effect": "tailwind",
-            "text": "美国高收益利差下跌 2.00bp（-0.49σ），结合当前ρ -0.76，对标普500的共振贡献+0.18"
+            "text": "美国高收益利差下跌 6.00bp（-0.88σ），结合当前ρ -0.79，对标普500的共振贡献+0.33"
           },
           {
-            "chain": "新兴市场HY收益率—美股链",
-            "driver": "新兴市场高收益公司债有效收益率",
-            "driverMove": 5,
-            "driverZ": 0.34,
-            "correlation": -0.4,
-            "contribution": -0.07,
+            "chain": "风险广度—美股链",
+            "driver": "跨资产风险参与率（剔除标普500）",
+            "driverMove": -40,
+            "driverZ": -1.19,
+            "correlation": 0.31,
+            "contribution": -0.16,
             "effect": "headwind",
-            "text": "新兴市场高收益公司债有效收益率上涨 5.00bp（+0.34σ），结合当前ρ -0.40，对标普500的共振贡献-0.07"
+            "text": "跨资产风险参与率（剔除标普500）下跌 40.00点（-1.19σ），结合当前ρ 0.31，对标普500的共振贡献-0.16"
           }
         ],
         "horizonOutlooks": [
@@ -341,26 +341,26 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bullish",
-            "score": 0.17,
+            "score": 0.48,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 52.43,
             "historicalReturnRangePct": {
               "low": -0.31,
-              "high": 0.52,
+              "high": 0.51,
               "samples": 307
             },
             "ruleName": "纯动量短线（波动调整）",
             "threshold": 0.35,
             "training": {
-              "samples": 515,
-              "accuracyPct": 49.13,
+              "samples": 514,
+              "accuracyPct": 49.22,
               "accuracyIntervalPct": {
-                "low": 44.83,
-                "high": 53.43
+                "low": 44.92,
+                "high": 53.53
               },
-              "bestBaselinePct": 49.51,
-              "liftPct": -0.38
+              "bestBaselinePct": 49.42,
+              "liftPct": -0.2
             },
             "validation": {
               "samples": 211,
@@ -375,13 +375,13 @@
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.41,
-                "text": "1个观测期变化上涨 1.17%，波动调整信号+0.41"
+                "value": 0.48,
+                "text": "1个观测期变化上涨 1.46%，波动调整信号+0.48"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.58,
-                "text": "5个观测期变化下跌 3.91%，波动调整信号-0.58"
+                "value": 0.48,
+                "text": "5个观测期变化上涨 3.33%，波动调整信号+0.48"
               }
             ]
           },
@@ -389,48 +389,48 @@
             "id": "week",
             "label": "未来1周",
             "observations": 5,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 0.36,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 59.34,
+            "upProbabilityPct": 60.33,
             "historicalReturnRangePct": {
-              "low": -1.27,
-              "high": 2.32,
-              "samples": 89
+              "low": -0.5,
+              "high": 1.24,
+              "samples": 119
             },
-            "ruleName": "纯动量趋势方向",
+            "ruleName": "纯动量短线（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 278,
-              "accuracyPct": 54.68,
+              "samples": 177,
+              "accuracyPct": 54.8,
               "accuracyIntervalPct": {
-                "low": 48.8,
-                "high": 60.42
+                "low": 47.45,
+                "high": 61.95
               },
-              "bestBaselinePct": 60.07,
-              "liftPct": -5.39
+              "bestBaselinePct": 55.93,
+              "liftPct": -1.13
             },
             "validation": {
-              "samples": 120,
-              "accuracyPct": 54.17,
+              "samples": 80,
+              "accuracyPct": 45,
               "accuracyIntervalPct": {
-                "low": 45.26,
-                "high": 62.81
+                "low": 34.58,
+                "high": 55.88
               },
-              "bestBaselinePct": 54.17,
-              "liftPct": 0
+              "bestBaselinePct": 53.75,
+              "liftPct": -8.75
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.58,
-                "text": "5个观测期变化下跌 3.91%，波动调整信号-0.58"
+                "value": 0.48,
+                "text": "5个观测期变化上涨 3.33%，波动调整信号+0.48"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.45,
-                "text": "21个观测期变化下跌 5.97%，波动调整信号-0.45"
+                "value": -0.02,
+                "text": "21个观测期变化下跌 0.30%，波动调整信号-0.02"
               }
             ]
           },
@@ -439,47 +439,47 @@
             "label": "未来1月",
             "observations": 21,
             "direction": "bearish",
-            "score": -0.44,
+            "score": -0.19,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 57.89,
+            "upProbabilityPct": 69.23,
             "historicalReturnRangePct": {
-              "low": -3.4,
-              "high": 7.36,
-              "samples": 17
+              "low": -1.24,
+              "high": 6.65,
+              "samples": 11
             },
-            "ruleName": "纯动量短线（波动调整）",
+            "ruleName": "纯动量趋势（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 55,
-              "accuracyPct": 56.36,
+              "samples": 48,
+              "accuracyPct": 52.08,
               "accuracyIntervalPct": {
-                "low": 43.27,
-                "high": 68.63
+                "low": 38.33,
+                "high": 65.53
               },
-              "bestBaselinePct": 61.82,
-              "liftPct": -5.46
+              "bestBaselinePct": 62.5,
+              "liftPct": -10.42
             },
             "validation": {
               "samples": 22,
-              "accuracyPct": 54.55,
+              "accuracyPct": 59.09,
               "accuracyIntervalPct": {
-                "low": 34.66,
-                "high": 73.08
+                "low": 38.73,
+                "high": 76.74
               },
-              "bestBaselinePct": 54.55,
-              "liftPct": 0
+              "bestBaselinePct": 63.64,
+              "liftPct": -4.55
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.45,
-                "text": "21个观测期变化下跌 5.97%，波动调整信号-0.45"
+                "value": -0.02,
+                "text": "21个观测期变化下跌 0.30%，波动调整信号-0.02"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.39,
-                "text": "63个观测期变化下跌 8.69%，波动调整信号-0.39"
+                "value": -0.26,
+                "text": "63个观测期变化下跌 5.97%，波动调整信号-0.26"
               }
             ]
           },
@@ -488,47 +488,47 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -0.26,
+            "score": -0.21,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
             "historicalReturnRangePct": {
-              "low": null,
-              "high": null,
-              "samples": 0
+              "low": 0.41,
+              "high": 9.19,
+              "samples": 2
             },
-            "ruleName": "纯动量趋势（波动调整）",
-            "threshold": 0.5,
+            "ruleName": "纯动量短线（波动调整）",
+            "threshold": 0.35,
             "training": {
-              "samples": 8,
-              "accuracyPct": 37.5,
+              "samples": 13,
+              "accuracyPct": 61.54,
               "accuracyIntervalPct": {
-                "low": 13.68,
-                "high": 69.43
+                "low": 35.52,
+                "high": 82.29
               },
-              "bestBaselinePct": 37.5,
+              "bestBaselinePct": 61.54,
               "liftPct": 0
             },
             "validation": {
-              "samples": 4,
-              "accuracyPct": 75,
+              "samples": 6,
+              "accuracyPct": 100,
               "accuracyIntervalPct": {
-                "low": 30.06,
-                "high": 95.44
+                "low": 60.97,
+                "high": 100
               },
-              "bestBaselinePct": 75,
+              "bestBaselinePct": 100,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.39,
-                "text": "63个观测期变化下跌 8.69%，波动调整信号-0.39"
+                "value": -0.26,
+                "text": "63个观测期变化下跌 5.97%，波动调整信号-0.26"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.2,
-                "text": "126个观测期变化下跌 6.01%，波动调整信号-0.20"
+                "value": -0.07,
+                "text": "126个观测期变化下跌 2.29%，波动调整信号-0.07"
               }
             ]
           },
@@ -536,27 +536,27 @@
             "id": "halfYear",
             "label": "未来半年",
             "observations": 126,
-            "direction": "bearish",
-            "score": -0.09,
+            "direction": "bullish",
+            "score": 0.11,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 75,
+            "upProbabilityPct": 62.5,
             "historicalReturnRangePct": {
-              "low": 5.69,
-              "high": 16.67,
-              "samples": 2
+              "low": 0.23,
+              "high": 8.75,
+              "samples": 6
             },
-            "ruleName": "纯动量均衡（波动调整）",
+            "ruleName": "纯动量趋势（波动调整）",
             "threshold": 0.2,
             "training": {
               "samples": 8,
-              "accuracyPct": 50,
+              "accuracyPct": 62.5,
               "accuracyIntervalPct": {
-                "low": 21.52,
-                "high": 78.48
+                "low": 30.57,
+                "high": 86.32
               },
-              "bestBaselinePct": 75,
-              "liftPct": -25
+              "bestBaselinePct": 62.5,
+              "liftPct": 0
             },
             "validation": {
               "samples": 5,
@@ -571,13 +571,13 @@
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.2,
-                "text": "126个观测期变化下跌 6.01%，波动调整信号-0.20"
+                "value": -0.07,
+                "text": "126个观测期变化下跌 2.29%，波动调整信号-0.07"
               },
               {
                 "name": "252观测趋势",
-                "value": 0.05,
-                "text": "252个观测期变化上涨 2.31%，波动调整信号+0.05"
+                "value": 0.19,
+                "text": "252个观测期变化上涨 8.63%，波动调整信号+0.19"
               }
             ]
           },
@@ -586,13 +586,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bullish",
-            "score": 0.14,
+            "score": 0.25,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 60,
             "historicalReturnRangePct": {
-              "low": -2.64,
-              "high": 22.01,
+              "low": -0.68,
+              "high": 20.6,
               "samples": 3
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -620,13 +620,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": 0.05,
-                "text": "252个观测期变化上涨 2.31%，波动调整信号+0.05"
+                "value": 0.19,
+                "text": "252个观测期变化上涨 8.63%，波动调整信号+0.19"
               },
               {
                 "name": "504观测趋势",
-                "value": 0.24,
-                "text": "504个观测期变化上涨 14.63%，波动调整信号+0.24"
+                "value": 0.32,
+                "text": "504个观测期变化上涨 20.66%，波动调整信号+0.32"
               }
             ]
           }
@@ -635,38 +635,38 @@
       {
         "id": "nasdaq",
         "name": "纳斯达克综合",
-        "date": "2026-12-16",
-        "dailyMove": 1.48,
+        "date": "2026-12-18",
+        "dailyMove": 1.92,
         "drivers": [
           {
             "chain": "VIX—科技股链",
             "driver": "VIX波动率",
-            "driverMove": -6.42,
-            "driverZ": -0.6,
+            "driverMove": -14.67,
+            "driverZ": -1.15,
             "correlation": -0.88,
-            "contribution": 0.26,
+            "contribution": 0.46,
             "effect": "tailwind",
-            "text": "VIX波动率下跌 6.42%（-0.60σ），结合当前ρ -0.88，对纳斯达克综合的共振贡献+0.26"
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.88，对纳斯达克综合的共振贡献+0.46"
           },
           {
             "chain": "高收益利差—科技股链",
             "driver": "美国高收益利差",
-            "driverMove": -2,
-            "driverZ": -0.49,
-            "correlation": -0.79,
-            "contribution": 0.19,
+            "driverMove": -6,
+            "driverZ": -0.88,
+            "correlation": -0.81,
+            "contribution": 0.33,
             "effect": "tailwind",
-            "text": "美国高收益利差下跌 2.00bp（-0.49σ），结合当前ρ -0.79，对纳斯达克综合的共振贡献+0.19"
+            "text": "美国高收益利差下跌 6.00bp（-0.88σ），结合当前ρ -0.81，对纳斯达克综合的共振贡献+0.33"
           },
           {
             "chain": "风险压力共振—纳指链",
             "driver": "全球风险压力共振指数",
-            "driverMove": -0.24,
-            "driverZ": -0.21,
-            "correlation": -0.57,
-            "contribution": 0.06,
-            "effect": "tailwind",
-            "text": "全球风险压力共振指数下跌 0.24点（-0.21σ），结合当前ρ -0.57，对纳斯达克综合的共振贡献+0.06"
+            "driverMove": 0.41,
+            "driverZ": 0.34,
+            "correlation": -0.56,
+            "contribution": -0.09,
+            "effect": "headwind",
+            "text": "全球风险压力共振指数上涨 0.41点（+0.34σ），结合当前ρ -0.56，对纳斯达克综合的共振贡献-0.09"
           }
         ],
         "horizonOutlooks": [
@@ -675,47 +675,47 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bullish",
-            "score": 0.08,
+            "score": 0.51,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 54.01,
+            "upProbabilityPct": 53.85,
             "historicalReturnRangePct": {
               "low": -0.48,
-              "high": 0.66,
-              "samples": 285
+              "high": 0.65,
+              "samples": 284
             },
             "ruleName": "纯动量均衡（波动调整）",
             "threshold": 0.35,
             "training": {
-              "samples": 482,
-              "accuracyPct": 49.59,
+              "samples": 481,
+              "accuracyPct": 49.48,
               "accuracyIntervalPct": {
-                "low": 45.14,
-                "high": 54.03
+                "low": 45.03,
+                "high": 53.93
               },
-              "bestBaselinePct": 51.45,
-              "liftPct": -1.86
+              "bestBaselinePct": 51.35,
+              "liftPct": -1.87
             },
             "validation": {
-              "samples": 196,
-              "accuracyPct": 48.98,
+              "samples": 197,
+              "accuracyPct": 49.24,
               "accuracyIntervalPct": {
-                "low": 42.07,
-                "high": 55.93
+                "low": 42.34,
+                "high": 56.17
               },
-              "bestBaselinePct": 53.57,
-              "liftPct": -4.59
+              "bestBaselinePct": 53.81,
+              "liftPct": -4.57
             },
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.39,
-                "text": "1个观测期变化上涨 1.48%，波动调整信号+0.39"
+                "value": 0.46,
+                "text": "1个观测期变化上涨 1.92%，波动调整信号+0.46"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.3,
-                "text": "5个观测期变化下跌 2.56%，波动调整信号-0.30"
+                "value": 0.57,
+                "text": "5个观测期变化上涨 5.51%，波动调整信号+0.57"
               }
             ]
           },
@@ -723,48 +723,48 @@
             "id": "week",
             "label": "未来1周",
             "observations": 5,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 55.21,
+            "upProbabilityPct": 65.43,
             "historicalReturnRangePct": {
-              "low": -2.15,
-              "high": 2.84,
-              "samples": 94
+              "low": -0.71,
+              "high": 1.91,
+              "samples": 160
             },
-            "ruleName": "纯动量趋势方向",
-            "threshold": 0.2,
+            "ruleName": "纯动量短线方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 279,
-              "accuracyPct": 54.84,
+              "samples": 257,
+              "accuracyPct": 58.75,
               "accuracyIntervalPct": {
-                "low": 48.97,
-                "high": 60.57
+                "low": 52.65,
+                "high": 64.6
               },
-              "bestBaselinePct": 58.78,
-              "liftPct": -3.94
+              "bestBaselinePct": 59.53,
+              "liftPct": -0.78
             },
             "validation": {
-              "samples": 120,
-              "accuracyPct": 54.17,
+              "samples": 110,
+              "accuracyPct": 50.91,
               "accuracyIntervalPct": {
-                "low": 45.26,
-                "high": 62.81
+                "low": 41.69,
+                "high": 60.06
               },
-              "bestBaselinePct": 50,
-              "liftPct": 4.17
+              "bestBaselinePct": 55.45,
+              "liftPct": -4.54
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.3,
-                "text": "5个观测期变化下跌 2.56%，波动调整信号-0.30"
+                "value": 0.57,
+                "text": "5个观测期变化上涨 5.51%，波动调整信号+0.57"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.25,
-                "text": "21个观测期变化下跌 4.33%，波动调整信号-0.25"
+                "value": 0.11,
+                "text": "21个观测期变化上涨 1.88%，波动调整信号+0.11"
               }
             ]
           },
@@ -773,47 +773,47 @@
             "label": "未来1月",
             "observations": 21,
             "direction": "bearish",
-            "score": -0.28,
+            "score": -0.38,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 50,
+            "upProbabilityPct": 57.14,
             "historicalReturnRangePct": {
-              "low": -3.3,
-              "high": 5.42,
-              "samples": 2
+              "low": -4.24,
+              "high": 7.28,
+              "samples": 19
             },
-            "ruleName": "纯动量短线（波动调整）",
-            "threshold": 0.5,
+            "ruleName": "纯动量趋势方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 18,
-              "accuracyPct": 50,
+              "samples": 61,
+              "accuracyPct": 59.02,
               "accuracyIntervalPct": {
-                "low": 29.03,
-                "high": 70.97
+                "low": 46.5,
+                "high": 70.46
               },
-              "bestBaselinePct": 50,
-              "liftPct": 0
+              "bestBaselinePct": 63.93,
+              "liftPct": -4.91
             },
             "validation": {
-              "samples": 8,
-              "accuracyPct": 37.5,
+              "samples": 26,
+              "accuracyPct": 61.54,
               "accuracyIntervalPct": {
-                "low": 13.68,
-                "high": 69.43
+                "low": 42.53,
+                "high": 77.57
               },
-              "bestBaselinePct": 37.5,
-              "liftPct": 0
+              "bestBaselinePct": 65.38,
+              "liftPct": -3.84
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.25,
-                "text": "21个观测期变化下跌 4.33%，波动调整信号-0.25"
+                "value": 0.11,
+                "text": "21个观测期变化上涨 1.88%，波动调整信号+0.11"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.37,
-                "text": "63个观测期变化下跌 11.24%，波动调整信号-0.37"
+                "value": -0.26,
+                "text": "63个观测期变化下跌 8.24%，波动调整信号-0.26"
               }
             ]
           },
@@ -822,47 +822,47 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -0.28,
+            "score": -1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 40,
+            "upProbabilityPct": 42.86,
             "historicalReturnRangePct": {
-              "low": -4.03,
-              "high": 8.09,
-              "samples": 3
+              "low": -4.83,
+              "high": 14.33,
+              "samples": 5
             },
-            "ruleName": "纯动量趋势（波动调整）",
-            "threshold": 0.2,
+            "ruleName": "纯动量趋势方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 16,
-              "accuracyPct": 62.5,
+              "samples": 19,
+              "accuracyPct": 63.16,
               "accuracyIntervalPct": {
-                "low": 38.64,
-                "high": 81.52
+                "low": 41.04,
+                "high": 80.85
               },
-              "bestBaselinePct": 56.25,
-              "liftPct": 6.25
+              "bestBaselinePct": 57.89,
+              "liftPct": 5.27
             },
             "validation": {
-              "samples": 7,
-              "accuracyPct": 57.14,
+              "samples": 10,
+              "accuracyPct": 70,
               "accuracyIntervalPct": {
-                "low": 25.05,
-                "high": 84.18
+                "low": 39.68,
+                "high": 89.22
               },
-              "bestBaselinePct": 57.14,
-              "liftPct": 0
+              "bestBaselinePct": 80,
+              "liftPct": -10
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.37,
-                "text": "63个观测期变化下跌 11.24%，波动调整信号-0.37"
+                "value": -0.26,
+                "text": "63个观测期变化下跌 8.24%，波动调整信号-0.26"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.24,
-                "text": "126个观测期变化下跌 9.89%，波动调整信号-0.24"
+                "value": -0.11,
+                "text": "126个观测期变化下跌 4.89%，波动调整信号-0.11"
               }
             ]
           },
@@ -870,15 +870,15 @@
             "id": "halfYear",
             "label": "未来半年",
             "observations": 126,
-            "direction": "bearish",
-            "score": -0.12,
+            "direction": "bullish",
+            "score": 0.01,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 50,
+            "upProbabilityPct": 77.78,
             "historicalReturnRangePct": {
-              "low": 1.69,
-              "high": 20.97,
-              "samples": 2
+              "low": 5.84,
+              "high": 14.99,
+              "samples": 7
             },
             "ruleName": "纯动量均衡（波动调整）",
             "threshold": 0.2,
@@ -905,13 +905,13 @@
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.24,
-                "text": "126个观测期变化下跌 9.89%，波动调整信号-0.24"
+                "value": -0.11,
+                "text": "126个观测期变化下跌 4.89%，波动调整信号-0.11"
               },
               {
                 "name": "252观测趋势",
-                "value": 0.03,
-                "text": "252个观测期变化上涨 1.70%，波动调整信号+0.03"
+                "value": 0.16,
+                "text": "252个观测期变化上涨 9.67%，波动调整信号+0.16"
               }
             ]
           },
@@ -920,13 +920,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bullish",
-            "score": 0.11,
+            "score": 0.21,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 60,
             "historicalReturnRangePct": {
-              "low": -4.63,
-              "high": 32.73,
+              "low": -5.74,
+              "high": 29.51,
               "samples": 3
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -954,13 +954,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": 0.03,
-                "text": "252个观测期变化上涨 1.70%，波动调整信号+0.03"
+                "value": 0.16,
+                "text": "252个观测期变化上涨 9.67%，波动调整信号+0.16"
               },
               {
                 "name": "504观测趋势",
-                "value": 0.21,
-                "text": "504个观测期变化上涨 17.04%，波动调整信号+0.21"
+                "value": 0.28,
+                "text": "504个观测期变化上涨 24.90%，波动调整信号+0.28"
               }
             ]
           }
@@ -969,28 +969,18 @@
       {
         "id": "shanghai",
         "name": "上证综指",
-        "date": "2026-12-17",
-        "dailyMove": -0.17,
+        "date": "2026-12-21",
+        "dailyMove": 0.12,
         "drivers": [
-          {
-            "chain": "USD/CNY—A股链",
-            "driver": "USD/CNY",
-            "driverMove": 0.04,
-            "driverZ": 0.49,
-            "correlation": -0.45,
-            "contribution": -0.11,
-            "effect": "headwind",
-            "text": "USD/CNY上涨 0.04%（+0.49σ），结合当前ρ -0.45，对上证综指的共振贡献-0.11"
-          },
           {
             "chain": "全球股指广度—A股链",
             "driver": "全球股指参与率（剔除上证综指）",
-            "driverMove": 40,
-            "driverZ": 0.96,
-            "correlation": 0.22,
-            "contribution": 0.1,
-            "effect": "tailwind",
-            "text": "全球股指参与率（剔除上证综指）上涨 40.00点（+0.96σ），结合当前ρ 0.22，对上证综指的共振贡献+0.10"
+            "driverMove": 20,
+            "driverZ": 0.46,
+            "correlation": 0.21,
+            "contribution": 0.05,
+            "effect": "neutral",
+            "text": "全球股指参与率（剔除上证综指）上涨 20.00点（+0.46σ），结合当前ρ 0.21，对上证综指的共振贡献+0.05"
           }
         ],
         "horizonOutlooks": [
@@ -999,26 +989,26 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.38,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 53.49,
+            "upProbabilityPct": 54.55,
             "historicalReturnRangePct": {
-              "low": -0.46,
+              "low": -0.44,
               "high": 0.65,
-              "samples": 84
+              "samples": 86
             },
             "ruleName": "纯动量趋势方向",
             "threshold": 0.35,
             "training": {
               "samples": 239,
-              "accuracyPct": 48.54,
+              "accuracyPct": 47.7,
               "accuracyIntervalPct": {
-                "low": 42.27,
-                "high": 54.84
+                "low": 41.45,
+                "high": 54.02
               },
               "bestBaselinePct": 51.88,
-              "liftPct": -3.34
+              "liftPct": -4.18
             },
             "validation": {
               "samples": 111,
@@ -1033,13 +1023,13 @@
             "factors": [
               {
                 "name": "1观测动量",
-                "value": -0.09,
-                "text": "1个观测期变化下跌 0.17%，波动调整信号-0.09"
+                "value": 0.06,
+                "text": "1个观测期变化上涨 0.12%，波动调整信号+0.06"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.23,
-                "text": "5个观测期变化下跌 1.00%，波动调整信号-0.23"
+                "value": -0.05,
+                "text": "5个观测期变化下跌 0.23%，波动调整信号-0.05"
               }
             ]
           },
@@ -1048,47 +1038,47 @@
             "label": "未来1周",
             "observations": 5,
             "direction": "bearish",
-            "score": -0.5,
+            "score": -0.12,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 55,
+            "upProbabilityPct": 70,
             "historicalReturnRangePct": {
-              "low": -1.06,
-              "high": 1.28,
-              "samples": 18
+              "low": -0.38,
+              "high": 1.56,
+              "samples": 8
             },
-            "ruleName": "纯动量短线方向",
-            "threshold": 0.35,
+            "ruleName": "纯动量均衡方向",
+            "threshold": 0.5,
             "training": {
-              "samples": 48,
-              "accuracyPct": 52.08,
+              "samples": 34,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 38.33,
-                "high": 65.53
+                "low": 34.07,
+                "high": 65.93
               },
-              "bestBaselinePct": 56.25,
-              "liftPct": -4.17
+              "bestBaselinePct": 58.82,
+              "liftPct": -8.82
             },
             "validation": {
-              "samples": 23,
-              "accuracyPct": 47.83,
+              "samples": 17,
+              "accuracyPct": 64.71,
               "accuracyIntervalPct": {
-                "low": 29.24,
-                "high": 67.04
+                "low": 41.3,
+                "high": 82.69
               },
-              "bestBaselinePct": 47.83,
+              "bestBaselinePct": 64.71,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.23,
-                "text": "5个观测期变化下跌 1.00%，波动调整信号-0.23"
+                "value": -0.05,
+                "text": "5个观测期变化下跌 0.23%，波动调整信号-0.05"
               },
               {
                 "name": "21观测趋势",
-                "value": 0.09,
-                "text": "21个观测期变化上涨 0.79%，波动调整信号+0.09"
+                "value": 0.28,
+                "text": "21个观测期变化上涨 2.56%，波动调整信号+0.28"
               }
             ]
           },
@@ -1097,7 +1087,7 @@
             "label": "未来1月",
             "observations": 21,
             "direction": "bearish",
-            "score": -0.14,
+            "score": -0.01,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1109,35 +1099,35 @@
             "ruleName": "纯动量均衡（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 5,
-              "accuracyPct": 80,
+              "samples": 6,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 37.55,
-                "high": 96.38
+                "low": 18.76,
+                "high": 81.24
               },
-              "bestBaselinePct": 80,
+              "bestBaselinePct": 50,
               "liftPct": 0
             },
             "validation": {
-              "samples": 2,
-              "accuracyPct": 50,
+              "samples": 3,
+              "accuracyPct": 66.67,
               "accuracyIntervalPct": {
-                "low": 9.45,
-                "high": 90.55
+                "low": 20.77,
+                "high": 93.85
               },
-              "bestBaselinePct": 50,
+              "bestBaselinePct": 66.67,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": 0.09,
-                "text": "21个观测期变化上涨 0.79%，波动调整信号+0.09"
+                "value": 0.28,
+                "text": "21个观测期变化上涨 2.56%，波动调整信号+0.28"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.42,
-                "text": "63个观测期变化下跌 7.00%，波动调整信号-0.42"
+                "value": -0.38,
+                "text": "63个观测期变化下跌 6.21%，波动调整信号-0.38"
               }
             ]
           },
@@ -1146,7 +1136,7 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -0.45,
+            "score": -0.43,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1168,25 +1158,25 @@
               "liftPct": 0
             },
             "validation": {
-              "samples": 1,
-              "accuracyPct": 100,
+              "samples": 0,
+              "accuracyPct": null,
               "accuracyIntervalPct": {
-                "low": 20.65,
-                "high": 100
+                "low": null,
+                "high": null
               },
-              "bestBaselinePct": 100,
-              "liftPct": 0
+              "bestBaselinePct": null,
+              "liftPct": null
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.42,
-                "text": "63个观测期变化下跌 7.00%，波动调整信号-0.42"
+                "value": -0.38,
+                "text": "63个观测期变化下跌 6.21%，波动调整信号-0.38"
               },
               {
                 "name": "126观测趋势",
                 "value": -0.49,
-                "text": "126个观测期变化下跌 11.73%，波动调整信号-0.49"
+                "text": "126个观测期变化下跌 11.78%，波动调整信号-0.49"
               }
             ]
           },
@@ -1195,7 +1185,7 @@
             "label": "未来半年",
             "observations": 126,
             "direction": "bearish",
-            "score": -0.37,
+            "score": -0.38,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1230,12 +1220,12 @@
               {
                 "name": "126观测动量",
                 "value": -0.49,
-                "text": "126个观测期变化下跌 11.73%，波动调整信号-0.49"
+                "text": "126个观测期变化下跌 11.78%，波动调整信号-0.49"
               },
               {
                 "name": "252观测趋势",
-                "value": -0.22,
-                "text": "252个观测期变化下跌 6.75%，波动调整信号-0.22"
+                "value": -0.23,
+                "text": "252个观测期变化下跌 7.14%，波动调整信号-0.23"
               }
             ]
           },
@@ -1244,7 +1234,7 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bearish",
-            "score": -0.12,
+            "score": -0.13,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1278,13 +1268,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": -0.22,
-                "text": "252个观测期变化下跌 6.75%，波动调整信号-0.22"
+                "value": -0.23,
+                "text": "252个观测期变化下跌 7.14%，波动调整信号-0.23"
               },
               {
                 "name": "504观测趋势",
                 "value": 0,
-                "text": "504个观测期变化上涨 9.96%，波动调整信号+0.00"
+                "text": "504个观测期变化上涨 10.53%，波动调整信号+0.00"
               }
             ]
           }
@@ -1293,18 +1283,18 @@
       {
         "id": "hangseng",
         "name": "恒生指数",
-        "date": "2026-12-18",
-        "dailyMove": 1.11,
+        "date": "2026-12-22",
+        "dailyMove": 0.21,
         "drivers": [
           {
-            "chain": "USD/CNY—港股链",
-            "driver": "USD/CNY",
-            "driverMove": 0.04,
-            "driverZ": 0.49,
-            "correlation": -0.37,
-            "contribution": -0.09,
-            "effect": "headwind",
-            "text": "USD/CNY上涨 0.04%（+0.49σ），结合当前ρ -0.37，对恒生指数的共振贡献-0.09"
+            "chain": "风险压力共振—恒生指数链",
+            "driver": "全球风险压力共振指数",
+            "driverMove": 0.41,
+            "driverZ": 0.34,
+            "correlation": 0.23,
+            "contribution": 0.04,
+            "effect": "neutral",
+            "text": "全球风险压力共振指数上涨 0.41点（+0.34σ），结合当前ρ 0.23，对恒生指数的共振贡献+0.04"
           }
         ],
         "horizonOutlooks": [
@@ -1313,26 +1303,26 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bullish",
-            "score": 0.5,
+            "score": 1,
             "validated": true,
             "confidence": "validated",
-            "upProbabilityPct": 50.77,
+            "upProbabilityPct": 51.91,
             "historicalReturnRangePct": {
-              "low": -0.82,
+              "low": -0.79,
               "high": 0.68,
-              "samples": 128
+              "samples": 129
             },
             "ruleName": "纯动量短线方向",
             "threshold": 0.2,
             "training": {
               "samples": 258,
-              "accuracyPct": 49.22,
+              "accuracyPct": 49.61,
               "accuracyIntervalPct": {
-                "low": 43.18,
-                "high": 55.29
+                "low": 43.56,
+                "high": 55.67
               },
-              "bestBaselinePct": 45.74,
-              "liftPct": 3.48
+              "bestBaselinePct": 46.12,
+              "liftPct": 3.49
             },
             "validation": {
               "samples": 116,
@@ -1347,13 +1337,13 @@
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.45,
-                "text": "1个观测期变化上涨 1.11%，波动调整信号+0.45"
+                "value": 0.09,
+                "text": "1个观测期变化上涨 0.21%，波动调整信号+0.09"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.1,
-                "text": "5个观测期变化下跌 0.51%，波动调整信号-0.10"
+                "value": 0.12,
+                "text": "5个观测期变化上涨 0.61%，波动调整信号+0.12"
               }
             ]
           },
@@ -1361,48 +1351,48 @@
             "id": "week",
             "label": "未来1周",
             "observations": 5,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 0,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 60,
+            "upProbabilityPct": 47.62,
             "historicalReturnRangePct": {
-              "low": -0.41,
-              "high": 2.05,
-              "samples": 23
+              "low": -1.49,
+              "high": 0.92,
+              "samples": 19
             },
-            "ruleName": "纯动量趋势方向",
+            "ruleName": "纯动量趋势（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 52,
-              "accuracyPct": 36.54,
+              "samples": 33,
+              "accuracyPct": 54.55,
               "accuracyIntervalPct": {
-                "low": 24.8,
-                "high": 50.13
+                "low": 37.99,
+                "high": 70.16
               },
-              "bestBaselinePct": 32.69,
-              "liftPct": 3.85
+              "bestBaselinePct": 42.42,
+              "liftPct": 12.13
             },
             "validation": {
-              "samples": 23,
-              "accuracyPct": 43.48,
+              "samples": 18,
+              "accuracyPct": 44.44,
               "accuracyIntervalPct": {
-                "low": 25.63,
-                "high": 63.19
+                "low": 24.56,
+                "high": 66.28
               },
-              "bestBaselinePct": 52.17,
-              "liftPct": -8.69
+              "bestBaselinePct": 50,
+              "liftPct": -5.56
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.1,
-                "text": "5个观测期变化下跌 0.51%，波动调整信号-0.10"
+                "value": 0.12,
+                "text": "5个观测期变化上涨 0.61%，波动调整信号+0.12"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.29,
-                "text": "21个观测期变化下跌 3.18%，波动调整信号-0.29"
+                "value": -0.05,
+                "text": "21个观测期变化下跌 0.55%，波动调整信号-0.05"
               }
             ]
           },
@@ -1411,26 +1401,26 @@
             "label": "未来1月",
             "observations": 21,
             "direction": "bearish",
-            "score": -0.39,
+            "score": -0.27,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 66.67,
+            "upProbabilityPct": 80,
             "historicalReturnRangePct": {
-              "low": -0.41,
-              "high": 4.83,
-              "samples": 4
+              "low": 3.12,
+              "high": 5.13,
+              "samples": 3
             },
             "ruleName": "纯动量均衡（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 9,
-              "accuracyPct": 55.56,
+              "samples": 7,
+              "accuracyPct": 14.29,
               "accuracyIntervalPct": {
-                "low": 26.66,
-                "high": 81.12
+                "low": 2.57,
+                "high": 51.31
               },
-              "bestBaselinePct": 77.78,
-              "liftPct": -22.22
+              "bestBaselinePct": 28.57,
+              "liftPct": -14.28
             },
             "validation": {
               "samples": 2,
@@ -1445,13 +1435,13 @@
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.29,
-                "text": "21个观测期变化下跌 3.18%，波动调整信号-0.29"
+                "value": -0.05,
+                "text": "21个观测期变化下跌 0.55%，波动调整信号-0.05"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.52,
-                "text": "63个观测期变化下跌 10.65%，波动调整信号-0.52"
+                "value": -0.55,
+                "text": "63个观测期变化下跌 11.27%，波动调整信号-0.55"
               }
             ]
           },
@@ -1460,7 +1450,7 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -0.41,
+            "score": -0.39,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1472,35 +1462,35 @@
             "ruleName": "纯动量均衡（波动调整）",
             "threshold": 0.2,
             "training": {
-              "samples": 2,
-              "accuracyPct": 50,
-              "accuracyIntervalPct": {
-                "low": 9.45,
-                "high": 90.55
-              },
-              "bestBaselinePct": 50,
-              "liftPct": 0
-            },
-            "validation": {
               "samples": 1,
               "accuracyPct": 0,
               "accuracyIntervalPct": {
                 "low": 0,
                 "high": 79.35
               },
-              "bestBaselinePct": 100,
-              "liftPct": -100
+              "bestBaselinePct": 0,
+              "liftPct": 0
+            },
+            "validation": {
+              "samples": 0,
+              "accuracyPct": null,
+              "accuracyIntervalPct": {
+                "low": null,
+                "high": null
+              },
+              "bestBaselinePct": null,
+              "liftPct": null
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.52,
-                "text": "63个观测期变化下跌 10.65%，波动调整信号-0.52"
+                "value": -0.55,
+                "text": "63个观测期变化下跌 11.27%，波动调整信号-0.55"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.26,
-                "text": "126个观测期变化下跌 6.96%，波动调整信号-0.26"
+                "value": -0.19,
+                "text": "126个观测期变化下跌 4.92%，波动调整信号-0.19"
               }
             ]
           },
@@ -1509,7 +1499,7 @@
             "label": "未来半年",
             "observations": 126,
             "direction": "bearish",
-            "score": -0.3,
+            "score": -0.27,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1543,13 +1533,13 @@
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.26,
-                "text": "126个观测期变化下跌 6.96%，波动调整信号-0.26"
+                "value": -0.19,
+                "text": "126个观测期变化下跌 4.92%，波动调整信号-0.19"
               },
               {
                 "name": "252观测趋势",
-                "value": -0.35,
-                "text": "252个观测期变化下跌 13.41%，波动调整信号-0.35"
+                "value": -0.37,
+                "text": "252个观测期变化下跌 14.31%，波动调整信号-0.37"
               }
             ]
           },
@@ -1558,7 +1548,7 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bearish",
-            "score": -0.2,
+            "score": -0.21,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
@@ -1592,13 +1582,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": -0.35,
-                "text": "252个观测期变化下跌 13.41%，波动调整信号-0.35"
+                "value": -0.37,
+                "text": "252个观测期变化下跌 14.31%，波动调整信号-0.37"
               },
               {
                 "name": "504观测趋势",
                 "value": 0,
-                "text": "504个观测期变化下跌 6.09%，波动调整信号+0.00"
+                "text": "504个观测期变化下跌 5.84%，波动调整信号+0.00"
               }
             ]
           }
@@ -1607,38 +1597,38 @@
       {
         "id": "euro50",
         "name": "NASDAQ Euro 50",
-        "date": "2026-12-16",
-        "dailyMove": -0.88,
+        "date": "2026-12-18",
+        "dailyMove": 1.15,
         "drivers": [
           {
             "chain": "美股—欧股链",
             "driver": "标普500",
-            "driverMove": 1.17,
-            "driverZ": 1.02,
-            "correlation": 0.67,
-            "contribution": 0.32,
+            "driverMove": 1.46,
+            "driverZ": 1.11,
+            "correlation": 0.7,
+            "contribution": 0.35,
             "effect": "tailwind",
-            "text": "标普500上涨 1.17%（+1.02σ），结合当前ρ 0.67，对NASDAQ Euro 50的共振贡献+0.32"
+            "text": "标普500上涨 1.46%（+1.11σ），结合当前ρ 0.70，对NASDAQ Euro 50的共振贡献+0.35"
           },
           {
             "chain": "VIX—欧洲股市链",
             "driver": "VIX波动率",
-            "driverMove": -6.42,
-            "driverZ": -0.6,
-            "correlation": -0.55,
-            "contribution": 0.16,
+            "driverMove": -14.67,
+            "driverZ": -1.15,
+            "correlation": -0.56,
+            "contribution": 0.29,
             "effect": "tailwind",
-            "text": "VIX波动率下跌 6.42%（-0.60σ），结合当前ρ -0.55，对NASDAQ Euro 50的共振贡献+0.16"
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.56，对NASDAQ Euro 50的共振贡献+0.29"
           },
           {
-            "chain": "全球股指广度—欧洲股市链",
-            "driver": "全球股指参与率（剔除欧洲50）",
-            "driverMove": -6.67,
-            "driverZ": -0.17,
-            "correlation": 0.31,
-            "contribution": -0.03,
-            "effect": "neutral",
-            "text": "全球股指参与率（剔除欧洲50）下跌 6.67点（-0.17σ），结合当前ρ 0.31，对NASDAQ Euro 50的共振贡献-0.03"
+            "chain": "风险压力共振—欧洲50链",
+            "driver": "全球风险压力共振指数",
+            "driverMove": 0.41,
+            "driverZ": 0.34,
+            "correlation": -0.3,
+            "contribution": -0.05,
+            "effect": "headwind",
+            "text": "全球风险压力共振指数上涨 0.41点（+0.34σ），结合当前ρ -0.30，对NASDAQ Euro 50的共振贡献-0.05"
           }
         ],
         "horizonOutlooks": [
@@ -1646,27 +1636,27 @@
             "id": "day",
             "label": "未来1日",
             "observations": 1,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 55.3,
+            "upProbabilityPct": 50.98,
             "historicalReturnRangePct": {
-              "low": -0.5,
-              "high": 0.71,
-              "samples": 611
+              "low": -0.48,
+              "high": 0.59,
+              "samples": 765
             },
             "ruleName": "纯动量短线方向",
             "threshold": 0.2,
             "training": {
               "samples": 1376,
-              "accuracyPct": 45.42,
+              "accuracyPct": 45.49,
               "accuracyIntervalPct": {
-                "low": 42.81,
-                "high": 48.06
+                "low": 42.88,
+                "high": 48.13
               },
-              "bestBaselinePct": 49.2,
-              "liftPct": -3.78
+              "bestBaselinePct": 49.35,
+              "liftPct": -3.86
             },
             "validation": {
               "samples": 595,
@@ -1675,19 +1665,19 @@
                 "low": 42.25,
                 "high": 50.24
               },
-              "bestBaselinePct": 49.24,
-              "liftPct": -3.02
+              "bestBaselinePct": 49.41,
+              "liftPct": -3.19
             },
             "factors": [
               {
                 "name": "1观测动量",
-                "value": -0.38,
-                "text": "1个观测期变化下跌 0.88%，波动调整信号-0.38"
+                "value": 0.47,
+                "text": "1个观测期变化上涨 1.15%，波动调整信号+0.47"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.68,
-                "text": "5个观测期变化下跌 4.10%，波动调整信号-0.68"
+                "value": 0.2,
+                "text": "5个观测期变化上涨 1.02%，波动调整信号+0.20"
               }
             ]
           },
@@ -1695,48 +1685,48 @@
             "id": "week",
             "label": "未来1周",
             "observations": 5,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 0.75,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 56.14,
+            "upProbabilityPct": 62.75,
             "historicalReturnRangePct": {
-              "low": -1.27,
-              "high": 1.83,
-              "samples": 112
+              "low": -0.52,
+              "high": 1.44,
+              "samples": 151
             },
             "ruleName": "纯动量短线方向",
             "threshold": 0.35,
             "training": {
-              "samples": 262,
-              "accuracyPct": 52.67,
+              "samples": 249,
+              "accuracyPct": 54.22,
               "accuracyIntervalPct": {
-                "low": 46.63,
-                "high": 58.64
+                "low": 48.01,
+                "high": 60.29
               },
-              "bestBaselinePct": 55.34,
-              "liftPct": -2.67
+              "bestBaselinePct": 57.43,
+              "liftPct": -3.21
             },
             "validation": {
-              "samples": 108,
-              "accuracyPct": 50.93,
+              "samples": 111,
+              "accuracyPct": 49.55,
               "accuracyIntervalPct": {
-                "low": 41.63,
-                "high": 60.16
+                "low": 40.42,
+                "high": 58.71
               },
-              "bestBaselinePct": 52.78,
-              "liftPct": -1.85
+              "bestBaselinePct": 54.95,
+              "liftPct": -5.4
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.68,
-                "text": "5个观测期变化下跌 4.10%，波动调整信号-0.68"
+                "value": 0.2,
+                "text": "5个观测期变化上涨 1.02%，波动调整信号+0.20"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.4,
-                "text": "21个观测期变化下跌 4.23%，波动调整信号-0.40"
+                "value": 0.02,
+                "text": "21个观测期变化上涨 0.20%，波动调整信号+0.02"
               }
             ]
           },
@@ -1745,47 +1735,47 @@
             "label": "未来1月",
             "observations": 21,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.69,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 53.33,
+            "upProbabilityPct": 47.83,
             "historicalReturnRangePct": {
-              "low": -4.41,
-              "high": 6.46,
-              "samples": 13
+              "low": -2.84,
+              "high": 6.8,
+              "samples": 21
             },
             "ruleName": "纯动量趋势方向",
-            "threshold": 0.5,
+            "threshold": 0.35,
             "training": {
-              "samples": 46,
-              "accuracyPct": 50,
+              "samples": 65,
+              "accuracyPct": 56.92,
               "accuracyIntervalPct": {
-                "low": 36.12,
-                "high": 63.88
+                "low": 44.83,
+                "high": 68.24
               },
-              "bestBaselinePct": 47.83,
-              "liftPct": 2.17
+              "bestBaselinePct": 53.85,
+              "liftPct": 3.07
             },
             "validation": {
-              "samples": 18,
-              "accuracyPct": 33.33,
+              "samples": 25,
+              "accuracyPct": 56,
               "accuracyIntervalPct": {
-                "low": 16.28,
-                "high": 56.25
+                "low": 37.07,
+                "high": 73.33
               },
-              "bestBaselinePct": 55.56,
-              "liftPct": -22.23
+              "bestBaselinePct": 72,
+              "liftPct": -16
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.4,
-                "text": "21个观测期变化下跌 4.23%，波动调整信号-0.40"
+                "value": 0.02,
+                "text": "21个观测期变化上涨 0.20%，波动调整信号+0.02"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.29,
-                "text": "63个观测期变化下跌 5.12%，波动调整信号-0.29"
+                "value": -0.2,
+                "text": "63个观测期变化下跌 3.57%，波动调整信号-0.20"
               }
             ]
           },
@@ -1794,47 +1784,47 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.14,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 57.14,
+            "upProbabilityPct": 40,
             "historicalReturnRangePct": {
-              "low": -3.15,
-              "high": 13.13,
-              "samples": 5
+              "low": -3.19,
+              "high": 7.41,
+              "samples": 3
             },
-            "ruleName": "纯动量趋势方向",
-            "threshold": 0.35,
+            "ruleName": "纯动量趋势（波动调整）",
+            "threshold": 0.2,
             "training": {
-              "samples": 18,
+              "samples": 15,
               "accuracyPct": 66.67,
               "accuracyIntervalPct": {
-                "low": 43.75,
-                "high": 83.72
+                "low": 41.71,
+                "high": 84.82
               },
-              "bestBaselinePct": 72.22,
-              "liftPct": -5.55
+              "bestBaselinePct": 53.33,
+              "liftPct": 13.34
             },
             "validation": {
-              "samples": 10,
+              "samples": 6,
               "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 23.66,
-                "high": 76.34
+                "low": 18.76,
+                "high": 81.24
               },
-              "bestBaselinePct": 70,
-              "liftPct": -20
+              "bestBaselinePct": 50,
+              "liftPct": 0
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.29,
-                "text": "63个观测期变化下跌 5.12%，波动调整信号-0.29"
+                "value": -0.2,
+                "text": "63个观测期变化下跌 3.57%，波动调整信号-0.20"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.22,
-                "text": "126个观测期变化下跌 5.42%，波动调整信号-0.22"
+                "value": -0.12,
+                "text": "126个观测期变化下跌 3.13%，波动调整信号-0.12"
               }
             ]
           },
@@ -1843,47 +1833,47 @@
             "label": "未来半年",
             "observations": 126,
             "direction": "bearish",
-            "score": -0.5,
+            "score": -0.12,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 60,
             "historicalReturnRangePct": {
-              "low": 4.65,
-              "high": 17.34,
+              "low": 2.78,
+              "high": 15.95,
               "samples": 3
             },
-            "ruleName": "纯动量短线方向",
-            "threshold": 0.2,
+            "ruleName": "纯动量均衡方向",
+            "threshold": 0.5,
             "training": {
-              "samples": 10,
-              "accuracyPct": 60,
+              "samples": 8,
+              "accuracyPct": 37.5,
               "accuracyIntervalPct": {
-                "low": 31.27,
-                "high": 83.18
+                "low": 13.68,
+                "high": 69.43
               },
-              "bestBaselinePct": 70,
-              "liftPct": -10
+              "bestBaselinePct": 50,
+              "liftPct": -12.5
             },
             "validation": {
-              "samples": 5,
-              "accuracyPct": 60,
+              "samples": 4,
+              "accuracyPct": 75,
               "accuracyIntervalPct": {
-                "low": 23.07,
-                "high": 88.24
+                "low": 30.06,
+                "high": 95.44
               },
-              "bestBaselinePct": 80,
-              "liftPct": -20
+              "bestBaselinePct": 75,
+              "liftPct": 0
             },
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.22,
-                "text": "126个观测期变化下跌 5.42%，波动调整信号-0.22"
+                "value": -0.12,
+                "text": "126个观测期变化下跌 3.13%，波动调整信号-0.12"
               },
               {
                 "name": "252观测趋势",
-                "value": 0.08,
-                "text": "252个观测期变化上涨 2.80%，波动调整信号+0.08"
+                "value": 0.14,
+                "text": "252个观测期变化上涨 5.22%，波动调整信号+0.14"
               }
             ]
           },
@@ -1892,13 +1882,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bullish",
-            "score": 0.22,
+            "score": 0.28,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 33.33,
             "historicalReturnRangePct": {
-              "low": -2.59,
-              "high": -2.59,
+              "low": -2.06,
+              "high": -2.06,
               "samples": 1
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -1926,13 +1916,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": 0.08,
-                "text": "252个观测期变化上涨 2.80%，波动调整信号+0.08"
+                "value": 0.14,
+                "text": "252个观测期变化上涨 5.22%，波动调整信号+0.14"
               },
               {
                 "name": "504观测趋势",
-                "value": 0.39,
-                "text": "504个观测期变化上涨 20.16%，波动调整信号+0.39"
+                "value": 0.46,
+                "text": "504个观测期变化上涨 25.34%，波动调整信号+0.46"
               }
             ]
           }
@@ -1941,28 +1931,38 @@
       {
         "id": "nikkei",
         "name": "日经225",
-        "date": "2026-12-17",
-        "dailyMove": 2.99,
+        "date": "2026-12-21",
+        "dailyMove": 1.58,
         "drivers": [
           {
             "chain": "VIX—日本股市链",
             "driver": "VIX波动率",
-            "driverMove": -6.42,
-            "driverZ": -0.6,
-            "correlation": -0.26,
-            "contribution": 0.08,
+            "driverMove": -14.67,
+            "driverZ": -1.15,
+            "correlation": -0.3,
+            "contribution": 0.16,
             "effect": "tailwind",
-            "text": "VIX波动率下跌 6.42%（-0.60σ），结合当前ρ -0.26，对日经225的共振贡献+0.08"
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.30，对日经225的共振贡献+0.16"
           },
           {
             "chain": "风险压力共振—日经225链",
             "driver": "全球风险压力共振指数",
-            "driverMove": -0.24,
-            "driverZ": -0.21,
-            "correlation": 0.33,
-            "contribution": -0.03,
+            "driverMove": 0.41,
+            "driverZ": 0.34,
+            "correlation": 0.27,
+            "contribution": 0.05,
             "effect": "neutral",
-            "text": "全球风险压力共振指数下跌 0.24点（-0.21σ），结合当前ρ 0.33，对日经225的共振贡献-0.03"
+            "text": "全球风险压力共振指数上涨 0.41点（+0.34σ），结合当前ρ 0.27，对日经225的共振贡献+0.05"
+          },
+          {
+            "chain": "USD/JPY—日股链",
+            "driver": "USD/JPY",
+            "driverMove": 0.02,
+            "driverZ": -0.08,
+            "correlation": 0.3,
+            "contribution": -0.01,
+            "effect": "neutral",
+            "text": "USD/JPY上涨 0.02%（-0.08σ），结合当前ρ 0.30，对日经225的共振贡献-0.01"
           }
         ],
         "horizonOutlooks": [
@@ -1971,10 +1971,10 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bullish",
-            "score": 0.31,
+            "score": 1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 51.62,
+            "upProbabilityPct": 51.88,
             "historicalReturnRangePct": {
               "low": -0.53,
               "high": 0.67,
@@ -1984,13 +1984,13 @@
             "threshold": 0.2,
             "training": {
               "samples": 1387,
-              "accuracyPct": 47.22,
+              "accuracyPct": 47.37,
               "accuracyIntervalPct": {
-                "low": 44.61,
-                "high": 49.86
+                "low": 44.75,
+                "high": 50
               },
-              "bestBaselinePct": 50.4,
-              "liftPct": -3.18
+              "bestBaselinePct": 50.54,
+              "liftPct": -3.17
             },
             "validation": {
               "samples": 594,
@@ -2005,13 +2005,13 @@
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.63,
-                "text": "1个观测期变化上涨 2.99%，波动调整信号+0.63"
+                "value": 0.37,
+                "text": "1个观测期变化上涨 1.58%，波动调整信号+0.37"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.01,
-                "text": "5个观测期变化下跌 0.08%，波动调整信号-0.01"
+                "value": 0.47,
+                "text": "5个观测期变化上涨 4.70%，波动调整信号+0.47"
               }
             ]
           },
@@ -2020,47 +2020,47 @@
             "label": "未来1周",
             "observations": 5,
             "direction": "bullish",
-            "score": 0.25,
+            "score": 1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 54.04,
+            "upProbabilityPct": 55.19,
             "historicalReturnRangePct": {
-              "low": -1.04,
-              "high": 1.83,
-              "samples": 159
+              "low": -1.16,
+              "high": 1.64,
+              "samples": 152
             },
-            "ruleName": "纯动量短线方向",
-            "threshold": 0.2,
+            "ruleName": "纯动量趋势方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 277,
-              "accuracyPct": 49.82,
+              "samples": 259,
+              "accuracyPct": 47.1,
               "accuracyIntervalPct": {
-                "low": 43.97,
-                "high": 55.67
+                "low": 41.11,
+                "high": 53.18
               },
-              "bestBaselinePct": 49.82,
-              "liftPct": 0
+              "bestBaselinePct": 54.44,
+              "liftPct": -7.34
             },
             "validation": {
-              "samples": 115,
-              "accuracyPct": 50.43,
+              "samples": 110,
+              "accuracyPct": 46.36,
               "accuracyIntervalPct": {
-                "low": 41.43,
-                "high": 59.41
+                "low": 37.32,
+                "high": 55.65
               },
-              "bestBaselinePct": 55.65,
-              "liftPct": -5.22
+              "bestBaselinePct": 53.64,
+              "liftPct": -7.28
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.01,
-                "text": "5个观测期变化下跌 0.08%，波动调整信号-0.01"
+                "value": 0.47,
+                "text": "5个观测期变化上涨 4.70%，波动调整信号+0.47"
               },
               {
                 "name": "21观测趋势",
-                "value": 0.08,
-                "text": "21个观测期变化上涨 1.54%，波动调整信号+0.08"
+                "value": 0.18,
+                "text": "21个观测期变化上涨 3.36%，波动调整信号+0.18"
               }
             ]
           },
@@ -2070,46 +2070,46 @@
             "observations": 21,
             "direction": "bearish",
             "score": -0.38,
-            "validated": false,
-            "confidence": "watch",
-            "upProbabilityPct": 40.91,
+            "validated": true,
+            "confidence": "validated",
+            "upProbabilityPct": 52,
             "historicalReturnRangePct": {
-              "low": -2.01,
-              "high": 2.61,
-              "samples": 20
+              "low": -3.34,
+              "high": 4.16,
+              "samples": 23
             },
             "ruleName": "纯动量趋势方向",
-            "threshold": 0.5,
+            "threshold": 0.35,
             "training": {
-              "samples": 48,
-              "accuracyPct": 58.33,
+              "samples": 59,
+              "accuracyPct": 54.24,
               "accuracyIntervalPct": {
-                "low": 44.28,
-                "high": 71.15
+                "low": 41.66,
+                "high": 66.3
               },
-              "bestBaselinePct": 52.08,
-              "liftPct": 6.25
+              "bestBaselinePct": 52.54,
+              "liftPct": 1.7
             },
             "validation": {
-              "samples": 21,
-              "accuracyPct": 57.14,
+              "samples": 26,
+              "accuracyPct": 61.54,
               "accuracyIntervalPct": {
-                "low": 36.55,
-                "high": 75.53
+                "low": 42.53,
+                "high": 77.57
               },
-              "bestBaselinePct": 57.14,
-              "liftPct": 0
+              "bestBaselinePct": 57.69,
+              "liftPct": 3.85
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": 0.08,
-                "text": "21个观测期变化上涨 1.54%，波动调整信号+0.08"
+                "value": 0.18,
+                "text": "21个观测期变化上涨 3.36%，波动调整信号+0.18"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.2,
-                "text": "63个观测期变化下跌 6.63%，波动调整信号-0.20"
+                "value": -0.1,
+                "text": "63个观测期变化下跌 3.22%，波动调整信号-0.10"
               }
             ]
           },
@@ -2118,47 +2118,47 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -0.2,
+            "score": -1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 60,
+            "upProbabilityPct": 63.64,
             "historicalReturnRangePct": {
-              "low": 2.12,
-              "high": 9.27,
-              "samples": 3
+              "low": -0.15,
+              "high": 8.89,
+              "samples": 9
             },
-            "ruleName": "纯动量均衡（波动调整）",
+            "ruleName": "纯动量短线方向",
             "threshold": 0.2,
             "training": {
-              "samples": 13,
-              "accuracyPct": 46.15,
+              "samples": 20,
+              "accuracyPct": 35,
               "accuracyIntervalPct": {
-                "low": 23.21,
-                "high": 70.86
+                "low": 18.12,
+                "high": 56.71
               },
-              "bestBaselinePct": 46.15,
+              "bestBaselinePct": 35,
               "liftPct": 0
             },
             "validation": {
-              "samples": 7,
-              "accuracyPct": 71.43,
+              "samples": 10,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 35.89,
-                "high": 91.78
+                "low": 23.66,
+                "high": 76.34
               },
-              "bestBaselinePct": 71.43,
-              "liftPct": 0
+              "bestBaselinePct": 70,
+              "liftPct": -20
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.2,
-                "text": "63个观测期变化下跌 6.63%，波动调整信号-0.20"
+                "value": -0.1,
+                "text": "63个观测期变化下跌 3.22%，波动调整信号-0.10"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.21,
-                "text": "126个观测期变化下跌 9.47%，波动调整信号-0.21"
+                "value": -0.25,
+                "text": "126个观测期变化下跌 11.48%，波动调整信号-0.25"
               }
             ]
           },
@@ -2166,48 +2166,48 @@
             "id": "halfYear",
             "label": "未来半年",
             "observations": 126,
-            "direction": "bearish",
-            "score": -0.5,
+            "direction": "bullish",
+            "score": 0.38,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 80,
+            "upProbabilityPct": 62.5,
             "historicalReturnRangePct": {
-              "low": 4.71,
-              "high": 12.71,
-              "samples": 3
+              "low": -4.82,
+              "high": 5.68,
+              "samples": 6
             },
-            "ruleName": "纯动量短线方向",
+            "ruleName": "纯动量趋势方向",
             "threshold": 0.2,
             "training": {
               "samples": 10,
-              "accuracyPct": 40,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 16.82,
-                "high": 68.73
+                "low": 23.66,
+                "high": 76.34
               },
               "bestBaselinePct": 50,
-              "liftPct": -10
+              "liftPct": 0
             },
             "validation": {
               "samples": 4,
-              "accuracyPct": 75,
+              "accuracyPct": 100,
               "accuracyIntervalPct": {
-                "low": 30.06,
-                "high": 95.44
+                "low": 51.01,
+                "high": 100
               },
-              "bestBaselinePct": 75,
+              "bestBaselinePct": 100,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.21,
-                "text": "126个观测期变化下跌 9.47%，波动调整信号-0.21"
+                "value": -0.25,
+                "text": "126个观测期变化下跌 11.48%，波动调整信号-0.25"
               },
               {
                 "name": "252观测趋势",
-                "value": 0.3,
-                "text": "252个观测期变化上涨 19.86%，波动调整信号+0.30"
+                "value": 0.32,
+                "text": "252个观测期变化上涨 21.68%，波动调整信号+0.32"
               }
             ]
           },
@@ -2216,13 +2216,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bullish",
-            "score": 0.41,
+            "score": 0.44,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 25,
             "historicalReturnRangePct": {
-              "low": -6.21,
-              "high": -5.68,
+              "low": -5.43,
+              "high": -4.71,
               "samples": 2
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -2250,13 +2250,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": 0.3,
-                "text": "252个观测期变化上涨 19.86%，波动调整信号+0.30"
+                "value": 0.32,
+                "text": "252个观测期变化上涨 21.68%，波动调整信号+0.32"
               },
               {
                 "name": "504观测趋势",
-                "value": 0.55,
-                "text": "504个观测期变化上涨 55.83%，波动调整信号+0.55"
+                "value": 0.58,
+                "text": "504个观测期变化上涨 60.48%，波动调整信号+0.58"
               }
             ]
           }
@@ -2271,32 +2271,32 @@
           {
             "chain": "通胀预期—原油链",
             "driver": "美国10Y盈亏平衡通胀率",
-            "driverMove": 4,
-            "driverZ": 2.12,
+            "driverMove": 1,
+            "driverZ": 0.61,
             "correlation": 0.36,
-            "contribution": 0.28,
+            "contribution": 0.11,
             "effect": "tailwind",
-            "text": "美国10Y盈亏平衡通胀率上涨 4.00bp（+2.12σ），结合当前ρ 0.36，对WTI原油的共振贡献+0.28"
+            "text": "美国10Y盈亏平衡通胀率上涨 1.00bp（+0.61σ），结合当前ρ 0.36，对WTI原油的共振贡献+0.11"
           },
           {
-            "chain": "10Y−3M曲线—原油链",
-            "driver": "美债10Y−3M期限利差",
-            "driverMove": 8,
-            "driverZ": 1.55,
-            "correlation": 0.27,
-            "contribution": 0.18,
+            "chain": "风险广度—原油链",
+            "driver": "跨资产风险参与率（剔除WTI）",
+            "driverMove": -40,
+            "driverZ": -1.05,
+            "correlation": -0.23,
+            "contribution": 0.11,
             "effect": "tailwind",
-            "text": "美债10Y−3M期限利差上涨 8.00bp（+1.55σ），结合当前ρ 0.27，对WTI原油的共振贡献+0.18"
+            "text": "跨资产风险参与率（剔除WTI）下跌 40.00点（-1.05σ），结合当前ρ -0.23，对WTI原油的共振贡献+0.11"
           },
           {
             "chain": "新兴市场HY收益率—原油链",
             "driver": "新兴市场高收益公司债有效收益率",
-            "driverMove": 5,
-            "driverZ": 0.34,
+            "driverMove": -1,
+            "driverZ": -0.57,
             "correlation": 0.23,
-            "contribution": 0.04,
-            "effect": "neutral",
-            "text": "新兴市场高收益公司债有效收益率上涨 5.00bp（+0.34σ），结合当前ρ 0.23，对WTI原油的共振贡献+0.04"
+            "contribution": -0.06,
+            "effect": "headwind",
+            "text": "新兴市场高收益公司债有效收益率下跌 1.00bp（-0.57σ），结合当前ρ 0.23，对WTI原油的共振贡献-0.06"
           }
         ],
         "horizonOutlooks": [
@@ -2599,8 +2599,8 @@
       {
         "id": "gold",
         "name": "黄金策略指数",
-        "date": "2026-12-16",
-        "dailyMove": -0.93,
+        "date": "2026-12-18",
+        "dailyMove": -0.26,
         "drivers": [
           {
             "chain": "圣路易斯金融压力—黄金链",
@@ -2613,24 +2613,24 @@
             "text": "圣路易斯联储金融压力指数上涨 0.23点（+1.17σ），结合当前ρ 0.24，对黄金策略指数的共振贡献+0.13"
           },
           {
-            "chain": "美元—黄金链",
-            "driver": "美元广义指数",
-            "driverMove": -0.03,
-            "driverZ": -0.53,
-            "correlation": -0.47,
-            "contribution": 0.12,
-            "effect": "tailwind",
-            "text": "美元广义指数下跌 0.03%（-0.53σ），结合当前ρ -0.47，对黄金策略指数的共振贡献+0.12"
-          },
-          {
             "chain": "风险压力共振—黄金链",
             "driver": "全球风险压力共振指数",
-            "driverMove": -0.24,
-            "driverZ": -0.21,
+            "driverMove": 0.41,
+            "driverZ": 0.34,
+            "correlation": -0.5,
+            "contribution": -0.08,
+            "effect": "headwind",
+            "text": "全球风险压力共振指数上涨 0.41点（+0.34σ），结合当前ρ -0.50，对黄金策略指数的共振贡献-0.08"
+          },
+          {
+            "chain": "美元—黄金链",
+            "driver": "美元广义指数",
+            "driverMove": 0.08,
+            "driverZ": -0.04,
             "correlation": -0.48,
-            "contribution": 0.05,
-            "effect": "tailwind",
-            "text": "全球风险压力共振指数下跌 0.24点（-0.21σ），结合当前ρ -0.48，对黄金策略指数的共振贡献+0.05"
+            "contribution": 0.01,
+            "effect": "neutral",
+            "text": "美元广义指数上涨 0.08%（-0.04σ），结合当前ρ -0.48，对黄金策略指数的共振贡献+0.01"
           }
         ],
         "horizonOutlooks": [
@@ -2639,47 +2639,47 @@
             "label": "未来1日",
             "observations": 1,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.44,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 48.31,
+            "upProbabilityPct": 48.41,
             "historicalReturnRangePct": {
               "low": -1.3,
               "high": 1.01,
-              "samples": 472
+              "samples": 471
             },
             "ruleName": "纯动量均衡方向",
             "threshold": 0.2,
             "training": {
               "samples": 991,
-              "accuracyPct": 50.76,
+              "accuracyPct": 50.66,
               "accuracyIntervalPct": {
-                "low": 47.65,
-                "high": 53.86
+                "low": 47.55,
+                "high": 53.76
               },
-              "bestBaselinePct": 48.34,
-              "liftPct": 2.42
+              "bestBaselinePct": 48.44,
+              "liftPct": 2.22
             },
             "validation": {
-              "samples": 433,
-              "accuracyPct": 50.81,
+              "samples": 432,
+              "accuracyPct": 50.93,
               "accuracyIntervalPct": {
-                "low": 46.11,
-                "high": 55.49
+                "low": 46.22,
+                "high": 55.61
               },
-              "bestBaselinePct": 56.81,
-              "liftPct": -6
+              "bestBaselinePct": 56.94,
+              "liftPct": -6.01
             },
             "factors": [
               {
                 "name": "1观测动量",
-                "value": -0.16,
-                "text": "1个观测期变化下跌 0.93%，波动调整信号-0.16"
+                "value": -0.04,
+                "text": "1个观测期变化下跌 0.26%，波动调整信号-0.04"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.61,
-                "text": "5个观测期变化下跌 9.28%，波动调整信号-0.61"
+                "value": -0.19,
+                "text": "5个观测期变化下跌 2.55%，波动调整信号-0.19"
               }
             ]
           },
@@ -2688,47 +2688,47 @@
             "label": "未来1周",
             "observations": 5,
             "direction": "bearish",
-            "score": -0.31,
+            "score": -0.12,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 50.54,
+            "upProbabilityPct": 46.53,
             "historicalReturnRangePct": {
-              "low": -2.37,
-              "high": 3.4,
-              "samples": 91
+              "low": -2.7,
+              "high": 2.68,
+              "samples": 99
             },
-            "ruleName": "纯动量趋势（波动调整）",
+            "ruleName": "纯动量均衡方向",
             "threshold": 0.2,
             "training": {
-              "samples": 196,
-              "accuracyPct": 48.47,
+              "samples": 201,
+              "accuracyPct": 50.25,
               "accuracyIntervalPct": {
-                "low": 41.57,
-                "high": 55.43
+                "low": 43.4,
+                "high": 57.09
               },
-              "bestBaselinePct": 47.96,
-              "liftPct": 0.51
+              "bestBaselinePct": 44.78,
+              "liftPct": 5.47
             },
             "validation": {
-              "samples": 76,
-              "accuracyPct": 50,
+              "samples": 86,
+              "accuracyPct": 52.33,
               "accuracyIntervalPct": {
-                "low": 39.03,
-                "high": 60.97
+                "low": 41.9,
+                "high": 62.55
               },
-              "bestBaselinePct": 64.47,
-              "liftPct": -14.47
+              "bestBaselinePct": 58.14,
+              "liftPct": -5.81
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.61,
-                "text": "5个观测期变化下跌 9.28%，波动调整信号-0.61"
+                "value": -0.19,
+                "text": "5个观测期变化下跌 2.55%，波动调整信号-0.19"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.18,
-                "text": "21个观测期变化下跌 4.91%，波动调整信号-0.18"
+                "value": 0.21,
+                "text": "21个观测期变化上涨 5.60%，波动调整信号+0.21"
               }
             ]
           },
@@ -2736,48 +2736,48 @@
             "id": "month",
             "label": "未来1月",
             "observations": 21,
-            "direction": "bearish",
-            "score": -1,
+            "direction": "bullish",
+            "score": 0.5,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 56.25,
+            "upProbabilityPct": 45.71,
             "historicalReturnRangePct": {
-              "low": -3.16,
-              "high": 11.28,
-              "samples": 30
+              "low": -8.21,
+              "high": 6.4,
+              "samples": 33
             },
-            "ruleName": "纯动量趋势方向",
-            "threshold": 0.2,
+            "ruleName": "纯动量短线方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 65,
-              "accuracyPct": 41.54,
+              "samples": 62,
+              "accuracyPct": 43.55,
               "accuracyIntervalPct": {
-                "low": 30.36,
-                "high": 53.66
+                "low": 31.94,
+                "high": 55.91
               },
-              "bestBaselinePct": 46.15,
-              "liftPct": -4.61
+              "bestBaselinePct": 48.39,
+              "liftPct": -4.84
             },
             "validation": {
-              "samples": 28,
-              "accuracyPct": 57.14,
+              "samples": 27,
+              "accuracyPct": 55.56,
               "accuracyIntervalPct": {
-                "low": 39.07,
-                "high": 73.49
+                "low": 37.31,
+                "high": 72.41
               },
-              "bestBaselinePct": 57.14,
+              "bestBaselinePct": 55.56,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.18,
-                "text": "21个观测期变化下跌 4.91%，波动调整信号-0.18"
+                "value": 0.21,
+                "text": "21个观测期变化上涨 5.60%，波动调整信号+0.21"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.44,
-                "text": "63个观测期变化下跌 22.06%，波动调整信号-0.44"
+                "value": -0.45,
+                "text": "63个观测期变化下跌 22.30%，波动调整信号-0.45"
               }
             ]
           },
@@ -2786,47 +2786,47 @@
             "label": "未来1季度",
             "observations": 63,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.75,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 50,
+            "upProbabilityPct": 66.67,
             "historicalReturnRangePct": {
-              "low": -5.34,
-              "high": 24.27,
+              "low": -4.14,
+              "high": 15.78,
               "samples": 10
             },
-            "ruleName": "纯动量趋势方向",
+            "ruleName": "纯动量短线方向",
             "threshold": 0.2,
             "training": {
               "samples": 21,
-              "accuracyPct": 47.62,
+              "accuracyPct": 33.33,
               "accuracyIntervalPct": {
-                "low": 28.34,
-                "high": 67.63
+                "low": 17.19,
+                "high": 54.63
               },
-              "bestBaselinePct": 47.62,
-              "liftPct": 0
+              "bestBaselinePct": 52.38,
+              "liftPct": -19.05
             },
             "validation": {
               "samples": 10,
-              "accuracyPct": 70,
+              "accuracyPct": 80,
               "accuracyIntervalPct": {
-                "low": 39.68,
-                "high": 89.22
+                "low": 49.02,
+                "high": 94.33
               },
-              "bestBaselinePct": 70,
+              "bestBaselinePct": 80,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.44,
-                "text": "63个观测期变化下跌 22.06%，波动调整信号-0.44"
+                "value": -0.45,
+                "text": "63个观测期变化下跌 22.30%，波动调整信号-0.45"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.08,
-                "text": "126个观测期变化下跌 4.97%，波动调整信号-0.08"
+                "value": -0.01,
+                "text": "126个观测期变化下跌 0.89%，波动调整信号-0.01"
               }
             ]
           },
@@ -2835,25 +2835,25 @@
             "label": "未来半年",
             "observations": 126,
             "direction": "bearish",
-            "score": -1,
+            "score": -0.25,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 60,
+            "upProbabilityPct": 50,
             "historicalReturnRangePct": {
-              "low": 3.32,
-              "high": 16.71,
-              "samples": 3
+              "low": -6.99,
+              "high": 13.77,
+              "samples": 4
             },
             "ruleName": "纯动量短线方向",
             "threshold": 0.35,
             "training": {
-              "samples": 8,
-              "accuracyPct": 25,
+              "samples": 9,
+              "accuracyPct": 44.44,
               "accuracyIntervalPct": {
-                "low": 7.15,
-                "high": 59.07
+                "low": 18.88,
+                "high": 73.34
               },
-              "bestBaselinePct": 25,
+              "bestBaselinePct": 44.44,
               "liftPct": 0
             },
             "validation": {
@@ -2863,19 +2863,19 @@
                 "low": 23.07,
                 "high": 88.24
               },
-              "bestBaselinePct": 60,
-              "liftPct": 0
+              "bestBaselinePct": 80,
+              "liftPct": -20
             },
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.08,
-                "text": "126个观测期变化下跌 4.97%，波动调整信号-0.08"
+                "value": -0.01,
+                "text": "126个观测期变化下跌 0.89%，波动调整信号-0.01"
               },
               {
                 "name": "252观测趋势",
-                "value": -0.16,
-                "text": "252个观测期变化下跌 14.78%，波动调整信号-0.16"
+                "value": -0.15,
+                "text": "252个观测期变化下跌 13.67%，波动调整信号-0.15"
               }
             ]
           },
@@ -2884,13 +2884,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bullish",
-            "score": 0.21,
+            "score": 0.23,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 50,
             "historicalReturnRangePct": {
-              "low": -18.28,
-              "high": 3.7,
+              "low": -16.45,
+              "high": 0.03,
               "samples": 2
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -2918,13 +2918,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": -0.16,
-                "text": "252个观测期变化下跌 14.78%，波动调整信号-0.16"
+                "value": -0.15,
+                "text": "252个观测期变化下跌 13.67%，波动调整信号-0.15"
               },
               {
                 "name": "504观测趋势",
-                "value": 0.67,
-                "text": "504个观测期变化上涨 108.11%，波动调整信号+0.67"
+                "value": 0.71,
+                "text": "504个观测期变化上涨 117.08%，波动调整信号+0.71"
               }
             ]
           }
@@ -2933,38 +2933,38 @@
       {
         "id": "btc",
         "name": "比特币",
-        "date": "2026-12-17",
-        "dailyMove": 0.98,
+        "date": "2026-12-21",
+        "dailyMove": -0.41,
         "drivers": [
           {
-            "chain": "风险广度—BTC链",
-            "driver": "跨资产风险参与率（剔除BTC）",
-            "driverMove": 42.86,
-            "driverZ": 1.24,
-            "correlation": 0.45,
-            "contribution": 0.25,
+            "chain": "VIX—BTC风险链",
+            "driver": "VIX波动率",
+            "driverMove": -14.67,
+            "driverZ": -1.15,
+            "correlation": -0.4,
+            "contribution": 0.21,
             "effect": "tailwind",
-            "text": "跨资产风险参与率（剔除BTC）上涨 42.86点（+1.24σ），结合当前ρ 0.45，对比特币的共振贡献+0.25"
-          },
-          {
-            "chain": "SOFR−EFFR—BTC链",
-            "driver": "SOFR−EFFR资金压力差",
-            "driverMove": -2,
-            "driverZ": -1.1,
-            "correlation": 0.37,
-            "contribution": -0.19,
-            "effect": "headwind",
-            "text": "SOFR−EFFR资金压力差下跌 2.00bp（-1.10σ），结合当前ρ 0.37，对比特币的共振贡献-0.19"
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.40，对比特币的共振贡献+0.21"
           },
           {
             "chain": "科技股—BTC链",
             "driver": "纳斯达克综合",
-            "driverMove": 1.48,
-            "driverZ": 0.95,
-            "correlation": 0.38,
-            "contribution": 0.17,
+            "driverMove": 1.92,
+            "driverZ": 1.08,
+            "correlation": 0.41,
+            "contribution": 0.2,
             "effect": "tailwind",
-            "text": "纳斯达克综合上涨 1.48%（+0.95σ），结合当前ρ 0.38，对比特币的共振贡献+0.17"
+            "text": "纳斯达克综合上涨 1.92%（+1.08σ），结合当前ρ 0.41，对比特币的共振贡献+0.20"
+          },
+          {
+            "chain": "风险广度—BTC链",
+            "driver": "跨资产风险参与率（剔除BTC）",
+            "driverMove": 28.57,
+            "driverZ": 0.82,
+            "correlation": 0.47,
+            "contribution": 0.18,
+            "effect": "tailwind",
+            "text": "跨资产风险参与率（剔除BTC）上涨 28.57点（+0.82σ），结合当前ρ 0.47，对比特币的共振贡献+0.18"
           }
         ],
         "horizonOutlooks": [
@@ -2972,48 +2972,48 @@
             "id": "day",
             "label": "未来1日",
             "observations": 1,
-            "direction": "bullish",
-            "score": 0.12,
+            "direction": "bearish",
+            "score": -0.75,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 46.79,
+            "upProbabilityPct": 54.38,
             "historicalReturnRangePct": {
-              "low": -1.26,
-              "high": 1.41,
-              "samples": 434
+              "low": -1.16,
+              "high": 1.54,
+              "samples": 603
             },
-            "ruleName": "纯动量均衡方向",
-            "threshold": 0.5,
+            "ruleName": "纯动量短线方向",
+            "threshold": 0.35,
             "training": {
-              "samples": 833,
-              "accuracyPct": 43.82,
+              "samples": 1210,
+              "accuracyPct": 45.21,
               "accuracyIntervalPct": {
-                "low": 40.48,
-                "high": 47.21
+                "low": 42.42,
+                "high": 48.02
               },
-              "bestBaselinePct": 45.02,
-              "liftPct": -1.2
+              "bestBaselinePct": 46.53,
+              "liftPct": -1.32
             },
             "validation": {
-              "samples": 367,
-              "accuracyPct": 49.32,
+              "samples": 523,
+              "accuracyPct": 49.52,
               "accuracyIntervalPct": {
-                "low": 44.24,
-                "high": 54.41
+                "low": 45.26,
+                "high": 53.79
               },
-              "bestBaselinePct": 50.14,
-              "liftPct": -0.82
+              "bestBaselinePct": 49.71,
+              "liftPct": -0.19
             },
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.13,
-                "text": "1个观测期变化上涨 0.98%，波动调整信号+0.13"
+                "value": -0.05,
+                "text": "1个观测期变化下跌 0.41%，波动调整信号-0.05"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.28,
-                "text": "5个观测期变化下跌 4.96%，波动调整信号-0.28"
+                "value": 0.01,
+                "text": "5个观测期变化上涨 0.09%，波动调整信号+0.01"
               }
             ]
           },
@@ -3022,47 +3022,47 @@
             "label": "未来1周",
             "observations": 5,
             "direction": "bearish",
-            "score": -1,
-            "validated": true,
-            "confidence": "validated",
-            "upProbabilityPct": 50.76,
+            "score": -0.25,
+            "validated": false,
+            "confidence": "watch",
+            "upProbabilityPct": 51.45,
             "historicalReturnRangePct": {
-              "low": -2.29,
-              "high": 3.94,
-              "samples": 130
+              "low": -3.13,
+              "high": 3.66,
+              "samples": 136
             },
-            "ruleName": "纯动量趋势方向",
+            "ruleName": "纯动量短线方向",
             "threshold": 0.2,
             "training": {
               "samples": 276,
-              "accuracyPct": 49.64,
+              "accuracyPct": 50.72,
               "accuracyIntervalPct": {
-                "low": 43.78,
-                "high": 55.5
+                "low": 44.86,
+                "high": 56.57
               },
-              "bestBaselinePct": 47.1,
-              "liftPct": 2.54
+              "bestBaselinePct": 51.45,
+              "liftPct": -0.73
             },
             "validation": {
-              "samples": 119,
-              "accuracyPct": 57.98,
+              "samples": 120,
+              "accuracyPct": 54.17,
               "accuracyIntervalPct": {
-                "low": 49,
-                "high": 66.47
+                "low": 45.26,
+                "high": 62.81
               },
-              "bestBaselinePct": 52.1,
-              "liftPct": 5.88
+              "bestBaselinePct": 48.33,
+              "liftPct": 5.84
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.28,
-                "text": "5个观测期变化下跌 4.96%，波动调整信号-0.28"
+                "value": 0.01,
+                "text": "5个观测期变化上涨 0.09%，波动调整信号+0.01"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.62,
-                "text": "21个观测期变化下跌 25.48%，波动调整信号-0.62"
+                "value": -0.6,
+                "text": "21个观测期变化下跌 24.48%，波动调整信号-0.60"
               }
             ]
           },
@@ -3074,44 +3074,44 @@
             "score": -1,
             "validated": true,
             "confidence": "validated",
-            "upProbabilityPct": 50,
+            "upProbabilityPct": 53.13,
             "historicalReturnRangePct": {
-              "low": -7.79,
-              "high": 10.22,
-              "samples": 32
+              "low": -3.66,
+              "high": 6.42,
+              "samples": 30
             },
             "ruleName": "纯动量趋势方向",
-            "threshold": 0.2,
+            "threshold": 0.35,
             "training": {
-              "samples": 66,
-              "accuracyPct": 53.03,
+              "samples": 62,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 41.16,
-                "high": 64.57
+                "low": 37.92,
+                "high": 62.08
               },
-              "bestBaselinePct": 48.48,
-              "liftPct": 4.55
+              "bestBaselinePct": 45.16,
+              "liftPct": 4.84
             },
             "validation": {
-              "samples": 29,
-              "accuracyPct": 55.17,
+              "samples": 28,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 37.55,
-                "high": 71.59
+                "low": 32.63,
+                "high": 67.37
               },
-              "bestBaselinePct": 48.28,
-              "liftPct": 6.89
+              "bestBaselinePct": 46.43,
+              "liftPct": 3.57
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.62,
-                "text": "21个观测期变化下跌 25.48%，波动调整信号-0.62"
+                "value": -0.6,
+                "text": "21个观测期变化下跌 24.48%，波动调整信号-0.60"
               },
               {
                 "name": "63观测趋势",
                 "value": -0.63,
-                "text": "63个观测期变化下跌 44.96%，波动调整信号-0.63"
+                "text": "63个观测期变化下跌 45.22%，波动调整信号-0.63"
               }
             ]
           },
@@ -3123,44 +3123,44 @@
             "score": -1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 58.33,
+            "upProbabilityPct": 50,
             "historicalReturnRangePct": {
-              "low": -13.39,
-              "high": 24.2,
+              "low": -13.61,
+              "high": 26.04,
               "samples": 10
             },
-            "ruleName": "纯动量短线方向",
+            "ruleName": "纯动量趋势方向",
             "threshold": 0.2,
             "training": {
               "samples": 21,
-              "accuracyPct": 47.62,
+              "accuracyPct": 52.38,
               "accuracyIntervalPct": {
-                "low": 28.34,
-                "high": 67.63
+                "low": 32.37,
+                "high": 71.66
               },
               "bestBaselinePct": 47.62,
-              "liftPct": 0
+              "liftPct": 4.76
             },
             "validation": {
               "samples": 10,
-              "accuracyPct": 40,
+              "accuracyPct": 30,
               "accuracyIntervalPct": {
-                "low": 16.82,
-                "high": 68.73
+                "low": 10.78,
+                "high": 60.32
               },
-              "bestBaselinePct": 50,
+              "bestBaselinePct": 40,
               "liftPct": -10
             },
             "factors": [
               {
                 "name": "63观测动量",
                 "value": -0.63,
-                "text": "63个观测期变化下跌 44.96%，波动调整信号-0.63"
+                "text": "63个观测期变化下跌 45.22%，波动调整信号-0.63"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.32,
-                "text": "126个观测期变化下跌 28.68%，波动调整信号-0.32"
+                "value": -0.34,
+                "text": "126个观测期变化下跌 30.44%，波动调整信号-0.34"
               }
             ]
           },
@@ -3174,8 +3174,8 @@
             "confidence": "watch",
             "upProbabilityPct": 50,
             "historicalReturnRangePct": {
-              "low": 1.77,
-              "high": 48.71,
+              "low": 3.28,
+              "high": 47.8,
               "samples": 2
             },
             "ruleName": "纯动量趋势方向",
@@ -3203,13 +3203,13 @@
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.32,
-                "text": "126个观测期变化下跌 28.68%，波动调整信号-0.32"
+                "value": -0.34,
+                "text": "126个观测期变化下跌 30.44%，波动调整信号-0.34"
               },
               {
                 "name": "252观测趋势",
-                "value": -0.3,
-                "text": "252个观测期变化下跌 37.03%，波动调整信号-0.30"
+                "value": -0.32,
+                "text": "252个观测期变化下跌 39.85%，波动调整信号-0.32"
               }
             ]
           },
@@ -3218,13 +3218,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bearish",
-            "score": -0.32,
+            "score": -0.33,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 66.67,
             "historicalReturnRangePct": {
-              "low": 84.66,
-              "high": 84.66,
+              "low": 75.17,
+              "high": 75.17,
               "samples": 1
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -3252,13 +3252,13 @@
             "factors": [
               {
                 "name": "252观测动量",
-                "value": -0.3,
-                "text": "252个观测期变化下跌 37.03%，波动调整信号-0.30"
+                "value": -0.32,
+                "text": "252个观测期变化下跌 39.85%，波动调整信号-0.32"
               },
               {
                 "name": "504观测趋势",
                 "value": -0.34,
-                "text": "504个观测期变化下跌 60.08%，波动调整信号-0.34"
+                "text": "504个观测期变化下跌 60.73%，波动调整信号-0.34"
               }
             ]
           }
@@ -3267,38 +3267,38 @@
       {
         "id": "eth",
         "name": "以太坊",
-        "date": "2026-12-17",
-        "dailyMove": 1.16,
+        "date": "2026-12-21",
+        "dailyMove": -0.53,
         "drivers": [
-          {
-            "chain": "BTC—ETH风险偏好链",
-            "driver": "比特币",
-            "driverMove": 0.98,
-            "driverZ": 0.5,
-            "correlation": 0.91,
-            "contribution": 0.22,
-            "effect": "tailwind",
-            "text": "比特币上涨 0.98%（+0.50σ），结合当前ρ 0.91，对以太坊的共振贡献+0.22"
-          },
           {
             "chain": "科技股—ETH链",
             "driver": "纳斯达克综合",
-            "driverMove": 1.48,
-            "driverZ": 0.95,
-            "correlation": 0.44,
-            "contribution": 0.19,
+            "driverMove": 1.92,
+            "driverZ": 1.08,
+            "correlation": 0.5,
+            "contribution": 0.25,
             "effect": "tailwind",
-            "text": "纳斯达克综合上涨 1.48%（+0.95σ），结合当前ρ 0.44，对以太坊的共振贡献+0.19"
+            "text": "纳斯达克综合上涨 1.92%（+1.08σ），结合当前ρ 0.50，对以太坊的共振贡献+0.25"
+          },
+          {
+            "chain": "VIX—ETH风险链",
+            "driver": "VIX波动率",
+            "driverMove": -14.67,
+            "driverZ": -1.15,
+            "correlation": -0.47,
+            "contribution": 0.24,
+            "effect": "tailwind",
+            "text": "VIX波动率下跌 14.67%（-1.15σ），结合当前ρ -0.47，对以太坊的共振贡献+0.24"
           },
           {
             "chain": "SOFR−EFFR—ETH链",
             "driver": "SOFR−EFFR资金压力差",
-            "driverMove": -2,
-            "driverZ": -1.1,
-            "correlation": 0.35,
-            "contribution": -0.18,
-            "effect": "headwind",
-            "text": "SOFR−EFFR资金压力差下跌 2.00bp（-1.10σ），结合当前ρ 0.35，对以太坊的共振贡献-0.18"
+            "driverMove": 1,
+            "driverZ": 0.46,
+            "correlation": 0.32,
+            "contribution": 0.07,
+            "effect": "tailwind",
+            "text": "SOFR−EFFR资金压力差上涨 1.00bp（+0.46σ），结合当前ρ 0.32，对以太坊的共振贡献+0.07"
           }
         ],
         "horizonOutlooks": [
@@ -3306,48 +3306,48 @@
             "id": "day",
             "label": "未来1日",
             "observations": 1,
-            "direction": "bearish",
-            "score": -0.38,
+            "direction": "bullish",
+            "score": 0.38,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 53.14,
+            "upProbabilityPct": 47.82,
             "historicalReturnRangePct": {
-              "low": -1.81,
-              "high": 2.09,
-              "samples": 604
+              "low": -1.66,
+              "high": 1.8,
+              "samples": 709
             },
             "ruleName": "纯动量趋势方向",
-            "threshold": 0.35,
+            "threshold": 0.2,
             "training": {
-              "samples": 1269,
-              "accuracyPct": 46.49,
+              "samples": 1379,
+              "accuracyPct": 46.63,
               "accuracyIntervalPct": {
-                "low": 43.76,
-                "high": 49.24
+                "low": 44.01,
+                "high": 49.27
               },
-              "bestBaselinePct": 48.62,
-              "liftPct": -2.13
+              "bestBaselinePct": 48.59,
+              "liftPct": -1.96
             },
             "validation": {
-              "samples": 538,
-              "accuracyPct": 46.84,
+              "samples": 586,
+              "accuracyPct": 46.93,
               "accuracyIntervalPct": {
-                "low": 42.66,
-                "high": 51.06
+                "low": 42.92,
+                "high": 50.98
               },
-              "bestBaselinePct": 49.07,
-              "liftPct": -2.23
+              "bestBaselinePct": 50.34,
+              "liftPct": -3.41
             },
             "factors": [
               {
                 "name": "1观测动量",
-                "value": 0.15,
-                "text": "1个观测期变化上涨 1.16%，波动调整信号+0.15"
+                "value": -0.07,
+                "text": "1个观测期变化下跌 0.53%，波动调整信号-0.07"
               },
               {
                 "name": "5观测趋势",
-                "value": -0.07,
-                "text": "5个观测期变化下跌 1.14%，波动调整信号-0.07"
+                "value": 0.16,
+                "text": "5个观测期变化上涨 2.95%，波动调整信号+0.16"
               }
             ]
           },
@@ -3356,47 +3356,47 @@
             "label": "未来1周",
             "observations": 5,
             "direction": "bearish",
-            "score": -0.15,
-            "validated": false,
-            "confidence": "watch",
-            "upProbabilityPct": 50.59,
+            "score": -0.38,
+            "validated": true,
+            "confidence": "validated",
+            "upProbabilityPct": 49.68,
             "historicalReturnRangePct": {
-              "low": -2.86,
-              "high": 4.77,
-              "samples": 83
+              "low": -3.3,
+              "high": 4.69,
+              "samples": 153
             },
-            "ruleName": "纯动量短线（波动调整）",
+            "ruleName": "纯动量趋势方向",
             "threshold": 0.2,
             "training": {
-              "samples": 171,
-              "accuracyPct": 52.05,
+              "samples": 278,
+              "accuracyPct": 53.24,
               "accuracyIntervalPct": {
-                "low": 44.6,
-                "high": 59.41
+                "low": 47.37,
+                "high": 59.02
               },
-              "bestBaselinePct": 53.22,
-              "liftPct": -1.17
+              "bestBaselinePct": 52.16,
+              "liftPct": 1.08
             },
             "validation": {
-              "samples": 68,
-              "accuracyPct": 58.82,
+              "samples": 118,
+              "accuracyPct": 50.85,
               "accuracyIntervalPct": {
-                "low": 46.96,
-                "high": 69.74
+                "low": 41.94,
+                "high": 59.7
               },
-              "bestBaselinePct": 58.82,
-              "liftPct": 0
+              "bestBaselinePct": 44.07,
+              "liftPct": 6.78
             },
             "factors": [
               {
                 "name": "5观测动量",
-                "value": -0.07,
-                "text": "5个观测期变化下跌 1.14%，波动调整信号-0.07"
+                "value": 0.16,
+                "text": "5个观测期变化上涨 2.95%，波动调整信号+0.16"
               },
               {
                 "name": "21观测趋势",
-                "value": -0.39,
-                "text": "21个观测期变化下跌 14.60%，波动调整信号-0.39"
+                "value": -0.29,
+                "text": "21个观测期变化下跌 10.88%，波动调整信号-0.29"
               }
             ]
           },
@@ -3406,46 +3406,46 @@
             "observations": 21,
             "direction": "bearish",
             "score": -1,
-            "validated": true,
-            "confidence": "validated",
-            "upProbabilityPct": 40,
+            "validated": false,
+            "confidence": "watch",
+            "upProbabilityPct": 45.95,
             "historicalReturnRangePct": {
-              "low": -13.55,
-              "high": 6.81,
-              "samples": 33
+              "low": -8.23,
+              "high": 11.49,
+              "samples": 35
             },
             "ruleName": "纯动量短线方向",
-            "threshold": 0.2,
+            "threshold": 0.35,
             "training": {
-              "samples": 66,
-              "accuracyPct": 59.09,
+              "samples": 60,
+              "accuracyPct": 50,
               "accuracyIntervalPct": {
-                "low": 47.05,
-                "high": 70.13
+                "low": 37.73,
+                "high": 62.27
               },
-              "bestBaselinePct": 56.06,
-              "liftPct": 3.03
+              "bestBaselinePct": 53.33,
+              "liftPct": -3.33
             },
             "validation": {
-              "samples": 29,
-              "accuracyPct": 55.17,
+              "samples": 27,
+              "accuracyPct": 62.96,
               "accuracyIntervalPct": {
-                "low": 37.55,
-                "high": 71.59
+                "low": 44.23,
+                "high": 78.47
               },
-              "bestBaselinePct": 51.72,
-              "liftPct": 3.45
+              "bestBaselinePct": 62.96,
+              "liftPct": 0
             },
             "factors": [
               {
                 "name": "21观测动量",
-                "value": -0.39,
-                "text": "21个观测期变化下跌 14.60%，波动调整信号-0.39"
+                "value": -0.29,
+                "text": "21个观测期变化下跌 10.88%，波动调整信号-0.29"
               },
               {
                 "name": "63观测趋势",
-                "value": -0.58,
-                "text": "63个观测期变化下跌 40.47%，波动调整信号-0.58"
+                "value": -0.54,
+                "text": "63个观测期变化下跌 38.52%，波动调整信号-0.54"
               }
             ]
           },
@@ -3457,44 +3457,44 @@
             "score": -1,
             "validated": false,
             "confidence": "watch",
-            "upProbabilityPct": 54.55,
+            "upProbabilityPct": 45.45,
             "historicalReturnRangePct": {
-              "low": -10.02,
-              "high": 51.21,
+              "low": -23.54,
+              "high": 24.26,
               "samples": 9
             },
-            "ruleName": "纯动量短线方向",
+            "ruleName": "纯动量趋势方向",
             "threshold": 0.2,
             "training": {
               "samples": 21,
-              "accuracyPct": 52.38,
+              "accuracyPct": 57.14,
               "accuracyIntervalPct": {
-                "low": 32.37,
-                "high": 71.66
+                "low": 36.55,
+                "high": 75.53
               },
-              "bestBaselinePct": 52.38,
-              "liftPct": 0
+              "bestBaselinePct": 42.86,
+              "liftPct": 14.28
             },
             "validation": {
               "samples": 10,
-              "accuracyPct": 40,
+              "accuracyPct": 20,
               "accuracyIntervalPct": {
-                "low": 16.82,
-                "high": 68.73
+                "low": 5.67,
+                "high": 50.98
               },
               "bestBaselinePct": 40,
-              "liftPct": 0
+              "liftPct": -20
             },
             "factors": [
               {
                 "name": "63观测动量",
-                "value": -0.58,
-                "text": "63个观测期变化下跌 40.47%，波动调整信号-0.58"
+                "value": -0.54,
+                "text": "63个观测期变化下跌 38.52%，波动调整信号-0.54"
               },
               {
                 "name": "126观测趋势",
-                "value": -0.26,
-                "text": "126个观测期变化下跌 22.93%，波动调整信号-0.26"
+                "value": -0.25,
+                "text": "126个观测期变化下跌 22.62%，波动调整信号-0.25"
               }
             ]
           },
@@ -3503,17 +3503,17 @@
             "label": "未来半年",
             "observations": 126,
             "direction": "bearish",
-            "score": -0.26,
+            "score": -1,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 60,
             "historicalReturnRangePct": {
-              "low": -24.89,
-              "high": 21.26,
+              "low": -26.9,
+              "high": 23.14,
               "samples": 3
             },
-            "ruleName": "纯动量短线（波动调整）",
-            "threshold": 0.2,
+            "ruleName": "纯动量短线方向",
+            "threshold": 0.35,
             "training": {
               "samples": 8,
               "accuracyPct": 50,
@@ -3525,25 +3525,25 @@
               "liftPct": 0
             },
             "validation": {
-              "samples": 4,
-              "accuracyPct": 0,
+              "samples": 5,
+              "accuracyPct": 20,
               "accuracyIntervalPct": {
-                "low": 0,
-                "high": 48.99
+                "low": 3.62,
+                "high": 62.45
               },
-              "bestBaselinePct": 50,
-              "liftPct": -50
+              "bestBaselinePct": 40,
+              "liftPct": -20
             },
             "factors": [
               {
                 "name": "126观测动量",
-                "value": -0.26,
-                "text": "126个观测期变化下跌 22.93%，波动调整信号-0.26"
+                "value": -0.25,
+                "text": "126个观测期变化下跌 22.62%，波动调整信号-0.25"
               },
               {
                 "name": "252观测趋势",
-                "value": -0.27,
-                "text": "252个观测期变化下跌 33.65%，波动调整信号-0.27"
+                "value": -0.29,
+                "text": "252个观测期变化下跌 37.72%，波动调整信号-0.29"
               }
             ]
           },
@@ -3552,13 +3552,13 @@
             "label": "未来1年",
             "observations": 252,
             "direction": "bearish",
-            "score": -0.29,
+            "score": -0.3,
             "validated": false,
             "confidence": "watch",
             "upProbabilityPct": 66.67,
             "historicalReturnRangePct": {
-              "low": 54.93,
-              "high": 54.93,
+              "low": 55.22,
+              "high": 55.22,
               "samples": 1
             },
             "ruleName": "纯动量均衡（波动调整）",
@@ -3574,25 +3574,25 @@
               "liftPct": -25
             },
             "validation": {
-              "samples": 2,
-              "accuracyPct": 100,
+              "samples": 3,
+              "accuracyPct": 66.67,
               "accuracyIntervalPct": {
-                "low": 34.24,
-                "high": 100
+                "low": 20.77,
+                "high": 93.85
               },
-              "bestBaselinePct": 100,
+              "bestBaselinePct": 66.67,
               "liftPct": 0
             },
             "factors": [
               {
                 "name": "252观测动量",
-                "value": -0.27,
-                "text": "252个观测期变化下跌 33.65%，波动调整信号-0.27"
+                "value": -0.29,
+                "text": "252个观测期变化下跌 37.72%，波动调整信号-0.29"
               },
               {
                 "name": "504观测趋势",
                 "value": -0.32,
-                "text": "504个观测期变化下跌 58.34%，波动调整信号-0.32"
+                "text": "504个观测期变化下跌 59.08%，波动调整信号-0.32"
               }
             ]
           }
