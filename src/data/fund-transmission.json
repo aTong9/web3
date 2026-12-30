@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-29T04:43:06.064Z",
-  "asOfDate": "2026-12-29",
+  "updatedAt": "2026-12-30T03:35:10.758Z",
+  "asOfDate": "2026-12-30",
   "markets": [
     {
       "id": "sp500",
       "name": "标普500",
-      "date": "2026-12-24",
-      "dailyMove": 0.71,
+      "date": "2026-12-28",
+      "dailyMove": -0.16,
       "dailyAttribution": {
         "alignment": "diverging",
-        "netContribution": -0.39,
-        "alignedDrivers": 1,
+        "netContribution": 0.62,
+        "alignedDrivers": 0,
         "totalDrivers": 3
       },
       "drivers": [
         {
           "chain": "全球股指广度—标普链",
           "driver": "全球股指参与率（剔除标普500）",
-          "driverMove": -100,
-          "driverZ": -2.36,
+          "driverMove": 80,
+          "driverZ": 1.85,
           "correlation": 0.39,
-          "contribution": -0.32,
-          "effect": "headwind",
-          "text": "全球股指参与率（剔除标普500）下跌 100.00点（-2.36σ），结合当前ρ 0.39，对标普500的共振贡献-0.32"
+          "contribution": 0.28,
+          "effect": "tailwind",
+          "text": "全球股指参与率（剔除标普500）上涨 80.00点（+1.85σ），结合当前ρ 0.39，对标普500的共振贡献+0.28"
         },
         {
           "chain": "风险广度—美股链",
           "driver": "跨资产风险参与率（剔除标普500）",
-          "driverMove": -100,
-          "driverZ": -2.83,
-          "correlation": 0.3,
-          "contribution": -0.27,
-          "effect": "headwind",
-          "text": "跨资产风险参与率（剔除标普500）下跌 100.00点（-2.83σ），结合当前ρ 0.30，对标普500的共振贡献-0.27"
+          "driverMove": 45.71,
+          "driverZ": 1.26,
+          "correlation": 0.32,
+          "contribution": 0.18,
+          "effect": "tailwind",
+          "text": "跨资产风险参与率（剔除标普500）上涨 45.71点（+1.26σ），结合当前ρ 0.32，对标普500的共振贡献+0.18"
         },
         {
-          "chain": "VIX—美股去杠杆链",
-          "driver": "VIX波动率",
-          "driverMove": -5.48,
-          "driverZ": -0.45,
-          "correlation": -0.89,
-          "contribution": 0.2,
+          "chain": "美元—全球股票链",
+          "driver": "美元广义指数",
+          "driverMove": -0.27,
+          "driverZ": -1.45,
+          "correlation": -0.26,
+          "contribution": 0.16,
           "effect": "tailwind",
-          "text": "VIX波动率下跌 5.48%（-0.45σ），结合当前ρ -0.89，对标普500的共振贡献+0.20"
+          "text": "美元广义指数下跌 0.27%（-1.45σ），结合当前ρ -0.26，对标普500的共振贡献+0.16"
         }
       ]
     },
     {
       "id": "nasdaq",
       "name": "纳斯达克综合",
-      "date": "2026-12-24",
-      "dailyMove": 0.63,
+      "date": "2026-12-28",
+      "dailyMove": -0.38,
       "dailyAttribution": {
         "alignment": "insufficient",
-        "netContribution": -0.01,
+        "netContribution": 0.05,
         "alignedDrivers": 2,
         "totalDrivers": 3
       },
@@ -61,44 +61,44 @@
         {
           "chain": "全球股指广度—科技股链",
           "driver": "全球股指参与率（剔除纳指）",
-          "driverMove": -100,
-          "driverZ": -2.42,
+          "driverMove": 80,
+          "driverZ": 1.89,
           "correlation": 0.4,
-          "contribution": -0.33,
+          "contribution": 0.29,
+          "effect": "tailwind",
+          "text": "全球股指参与率（剔除纳指）上涨 80.00点（+1.89σ），结合当前ρ 0.40，对纳斯达克综合的共振贡献+0.29"
+        },
+        {
+          "chain": "风险压力共振—纳指链",
+          "driver": "全球风险压力共振指数",
+          "driverMove": 0.53,
+          "driverZ": 0.48,
+          "correlation": -0.56,
+          "contribution": -0.13,
           "effect": "headwind",
-          "text": "全球股指参与率（剔除纳指）下跌 100.00点（-2.42σ），结合当前ρ 0.40，对纳斯达克综合的共振贡献-0.33"
+          "text": "全球风险压力共振指数上涨 0.53点（+0.48σ），结合当前ρ -0.56，对纳斯达克综合的共振贡献-0.13"
         },
         {
           "chain": "VIX—科技股链",
           "driver": "VIX波动率",
-          "driverMove": -5.48,
-          "driverZ": -0.45,
+          "driverMove": 4.12,
+          "driverZ": 0.24,
           "correlation": -0.88,
-          "contribution": 0.19,
-          "effect": "tailwind",
-          "text": "VIX波动率下跌 5.48%（-0.45σ），结合当前ρ -0.88，对纳斯达克综合的共振贡献+0.19"
-        },
-        {
-          "chain": "高收益利差—科技股链",
-          "driver": "美国高收益利差",
-          "driverMove": -2,
-          "driverZ": -0.32,
-          "correlation": -0.82,
-          "contribution": 0.13,
-          "effect": "tailwind",
-          "text": "美国高收益利差下跌 2.00bp（-0.32σ），结合当前ρ -0.82，对纳斯达克综合的共振贡献+0.13"
+          "contribution": -0.11,
+          "effect": "headwind",
+          "text": "VIX波动率上涨 4.12%（+0.24σ），结合当前ρ -0.88，对纳斯达克综合的共振贡献-0.11"
         }
       ]
     },
     {
       "id": "shanghai",
       "name": "上证综指",
-      "date": "2026-12-28",
-      "dailyMove": -0.11,
+      "date": "2026-12-29",
+      "dailyMove": 0.25,
       "dailyAttribution": {
-        "alignment": "diverging",
-        "netContribution": 0.38,
-        "alignedDrivers": 0,
+        "alignment": "confirming",
+        "netContribution": 0.15,
+        "alignedDrivers": 1,
         "totalDrivers": 2
       },
       "drivers": [
@@ -115,12 +115,12 @@
         {
           "chain": "全球股指广度—A股链",
           "driver": "全球股指参与率（剔除上证综指）",
-          "driverMove": 20,
-          "driverZ": 0.47,
-          "correlation": 0.21,
-          "contribution": 0.05,
-          "effect": "neutral",
-          "text": "全球股指参与率（剔除上证综指）上涨 20.00点（+0.47σ），结合当前ρ 0.21，对上证综指的共振贡献+0.05"
+          "driverMove": -80,
+          "driverZ": -1.92,
+          "correlation": 0.24,
+          "contribution": -0.18,
+          "effect": "headwind",
+          "text": "全球股指参与率（剔除上证综指）下跌 80.00点（-1.92σ），结合当前ρ 0.24，对上证综指的共振贡献-0.18"
         }
       ]
     }
@@ -186,8 +186,17 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "strong",
-      "signal": -0.54,
+      "signal": -0.55,
       "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
+    },
+    {
+      "title": "科技股—ETH链",
+      "left": "nasdaq",
+      "right": "eth",
+      "status": "confirming",
+      "strength": "strong",
+      "signal": 0.53,
+      "interpretation": "纳指收益与ETH后续收益关系"
     },
     {
       "title": "黄金—股票状态链",
@@ -199,21 +208,12 @@
       "interpretation": "负相关偏传统避险；正相关可能是流动性或通胀共同驱动"
     },
     {
-      "title": "科技股—ETH链",
-      "left": "nasdaq",
-      "right": "eth",
-      "status": "confirming",
-      "strength": "strong",
-      "signal": 0.51,
-      "interpretation": "纳指收益与ETH后续收益关系"
-    },
-    {
       "title": "2Y利率—科技股链",
       "left": "us2y",
       "right": "nasdaq",
       "status": "diverging",
       "strength": "medium",
-      "signal": 0.48,
+      "signal": 0.47,
       "interpretation": "2Y收益率日变化与纳指收益相关性"
     },
     {
@@ -231,26 +231,8 @@
       "right": "hangseng",
       "status": "confirming",
       "strength": "medium",
-      "signal": 0.42,
-      "interpretation": "上证综指与恒生指数收益相关性"
-    },
-    {
-      "title": "利率—科技股链",
-      "left": "us10y",
-      "right": "nasdaq",
-      "status": "diverging",
-      "strength": "medium",
       "signal": 0.41,
-      "interpretation": "10Y收益率日变化与纳指收益相关性"
-    },
-    {
-      "title": "实际利率—科技估值链",
-      "left": "real10y",
-      "right": "nasdaq",
-      "status": "diverging",
-      "strength": "medium",
-      "signal": 0.4,
-      "interpretation": "10Y实际利率日变化与纳指收益相关性"
+      "interpretation": "上证综指与恒生指数收益相关性"
     },
     {
       "title": "全球股指广度—科技股链",
@@ -260,6 +242,24 @@
       "strength": "medium",
       "signal": 0.4,
       "interpretation": "六大股指上涨参与率变化与纳指后续收益关系"
+    },
+    {
+      "title": "利率—科技股链",
+      "left": "us10y",
+      "right": "nasdaq",
+      "status": "diverging",
+      "strength": "medium",
+      "signal": 0.39,
+      "interpretation": "10Y收益率日变化与纳指收益相关性"
+    },
+    {
+      "title": "实际利率—科技估值链",
+      "left": "real10y",
+      "right": "nasdaq",
+      "status": "diverging",
+      "strength": "medium",
+      "signal": 0.39,
+      "interpretation": "10Y实际利率日变化与纳指收益相关性"
     },
     {
       "title": "全球股指广度—标普链",
@@ -276,7 +276,7 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "medium",
-      "signal": -0.38,
+      "signal": -0.37,
       "interpretation": "新兴市场HY有效收益率变化与标普后续收益关系"
     },
     {
@@ -294,7 +294,7 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "medium",
-      "signal": 0.3,
+      "signal": 0.32,
       "interpretation": "十项跟踪资产上涨参与率变化与标普后续收益关系"
     },
     {
@@ -316,12 +316,21 @@
       "interpretation": "上证综指与WTI收益相关性；仅作为中国需求高频代理"
     },
     {
+      "title": "全球股指广度—A股链",
+      "left": "globalbreadth_ex_shanghai",
+      "right": "shanghai",
+      "status": "confirming",
+      "strength": "weak",
+      "signal": 0.24,
+      "interpretation": "全球股指参与率变化与上证综指后续收益关系"
+    },
+    {
       "title": "10Y−3M曲线—美股状态链",
       "left": "termspread3m",
       "right": "sp500",
       "status": "context",
-      "strength": "medium",
-      "signal": 0.25,
+      "strength": "weak",
+      "signal": 0.24,
       "interpretation": "曲线倒挂加深偏衰退预警，快速变陡也可能来自降息或压力，需结合利率方向"
     },
     {
@@ -330,17 +339,8 @@
       "right": "nasdaq",
       "status": "diverging",
       "strength": "weak",
-      "signal": 0.22,
-      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
-    },
-    {
-      "title": "全球股指广度—A股链",
-      "left": "globalbreadth_ex_shanghai",
-      "right": "shanghai",
-      "status": "confirming",
-      "strength": "weak",
       "signal": 0.21,
-      "interpretation": "全球股指参与率变化与上证综指后续收益关系"
+      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
     },
     {
       "title": "政策路径差—美股链",
@@ -350,6 +350,15 @@
       "strength": "weak",
       "signal": 0.2,
       "interpretation": "2Y−EFFR差值变化与标普500后续收益关系"
+    },
+    {
+      "title": "10Y–2Y期限利差—美股状态链",
+      "left": "termspread",
+      "right": "sp500",
+      "status": "context",
+      "strength": "weak",
+      "signal": -0.18,
+      "interpretation": "曲线变陡可来自增长改善或降息预期，需结合利率方向解读"
     },
     {
       "title": "10Y期限溢价—标普500链",
@@ -368,15 +377,6 @@
       "strength": "weak",
       "signal": 0.17,
       "interpretation": "USD/JPY与纳指收益相关性；正相关更符合典型套息风险偏好"
-    },
-    {
-      "title": "10Y–2Y期限利差—美股状态链",
-      "left": "termspread",
-      "right": "sp500",
-      "status": "context",
-      "strength": "weak",
-      "signal": -0.17,
-      "interpretation": "曲线变陡可来自增长改善或降息预期，需结合利率方向解读"
     },
     {
       "title": "10Y期限溢价—纳指链",
@@ -420,7 +420,7 @@
       "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
-      "signal": 0.14,
+      "signal": 0.13,
       "interpretation": "5Y5Y远期通胀预期变化与纳指后续收益关系"
     },
     {
@@ -532,6 +532,15 @@
       "interpretation": "NFCI周变化与标普500收益相关性；负相关符合收紧传导"
     },
     {
+      "title": "风险压力共振—上证综指链",
+      "left": "riskstress",
+      "right": "shanghai",
+      "status": "dormant",
+      "strength": "weak",
+      "signal": 0.05,
+      "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
+    },
+    {
       "title": "隔夜逆回购—美股状态链",
       "left": "rrp",
       "right": "sp500",
@@ -548,15 +557,6 @@
       "strength": "unavailable",
       "signal": null,
       "interpretation": "铜价与上证综指收益关系；供给冲击时仅作状态线索"
-    },
-    {
-      "title": "风险压力共振—上证综指链",
-      "left": "riskstress",
-      "right": "shanghai",
-      "status": "dormant",
-      "strength": "weak",
-      "signal": 0,
-      "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
     },
     {
       "title": "圣路易斯金融压力—纳指链",
