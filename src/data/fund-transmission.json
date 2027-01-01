@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:46:21.395Z",
+  "updatedAt": "2027-01-01T03:52:45.266Z",
   "asOfDate": "2026-12-31",
   "markets": [
     {
@@ -9,11 +9,31 @@
       "dailyMove": -0.84,
       "dailyAttribution": {
         "alignment": "confirming",
-        "netContribution": -0.1,
+        "netContribution": -0.28,
         "alignedDrivers": 2,
         "totalDrivers": 3
       },
       "drivers": [
+        {
+          "chain": "VIX—美股去杠杆链",
+          "driver": "VIX波动率",
+          "driverMove": 8.17,
+          "driverZ": 0.52,
+          "correlation": -0.89,
+          "contribution": -0.23,
+          "effect": "headwind",
+          "text": "VIX波动率上涨 8.17%（+0.52σ），结合当前ρ -0.89，对标普500的共振贡献-0.23"
+        },
+        {
+          "chain": "信用利差—美股链",
+          "driver": "美国高收益利差",
+          "driverMove": 5,
+          "driverZ": 0.53,
+          "correlation": -0.82,
+          "contribution": -0.21,
+          "effect": "headwind",
+          "text": "美国高收益利差上涨 5.00bp（+0.53σ），结合当前ρ -0.82，对标普500的共振贡献-0.21"
+        },
         {
           "chain": "美元—全球股票链",
           "driver": "美元广义指数",
@@ -23,81 +43,61 @@
           "contribution": 0.16,
           "effect": "tailwind",
           "text": "美元广义指数下跌 0.27%（-1.45σ），结合当前ρ -0.26，对标普500的共振贡献+0.16"
-        },
-        {
-          "chain": "黄金—股票状态链",
-          "driver": "黄金策略指数",
-          "driverMove": -1.62,
-          "driverZ": -0.51,
-          "correlation": 0.52,
-          "contribution": -0.13,
-          "effect": "headwind",
-          "text": "黄金策略指数下跌 1.62%（-0.51σ），结合当前ρ 0.52，对标普500的共振贡献-0.13"
-        },
-        {
-          "chain": "圣路易斯金融压力—标普500链",
-          "driver": "圣路易斯联储金融压力指数",
-          "driverMove": -0.49,
-          "driverZ": -2.54,
-          "correlation": 0.15,
-          "contribution": -0.13,
-          "effect": "headwind",
-          "text": "圣路易斯联储金融压力指数下跌 0.49点（-2.54σ），结合当前ρ 0.15，对标普500的共振贡献-0.13"
         }
       ]
     },
     {
       "id": "nasdaq",
       "name": "纳斯达克综合",
-      "date": "2026-12-29",
-      "dailyMove": -0.61,
+      "date": "2026-12-30",
+      "dailyMove": -0.83,
       "dailyAttribution": {
-        "alignment": "diverging",
-        "netContribution": 0.3,
-        "alignedDrivers": 0,
+        "alignment": "confirming",
+        "netContribution": -0.52,
+        "alignedDrivers": 3,
         "totalDrivers": 3
       },
       "drivers": [
         {
-          "chain": "利率—科技股链",
-          "driver": "美债10Y",
-          "driverMove": 3,
-          "driverZ": 0.61,
-          "correlation": 0.39,
-          "contribution": 0.12,
-          "effect": "tailwind",
-          "text": "美债10Y上涨 3.00bp（+0.61σ），结合当前ρ 0.39，对纳斯达克综合的共振贡献+0.12"
+          "chain": "VIX—科技股链",
+          "driver": "VIX波动率",
+          "driverMove": 8.17,
+          "driverZ": 0.52,
+          "correlation": -0.88,
+          "contribution": -0.22,
+          "effect": "headwind",
+          "text": "VIX波动率上涨 8.17%（+0.52σ），结合当前ρ -0.88，对纳斯达克综合的共振贡献-0.22"
         },
         {
           "chain": "高收益利差—科技股链",
           "driver": "美国高收益利差",
-          "driverMove": -1,
-          "driverZ": -0.21,
+          "driverMove": 5,
+          "driverZ": 0.53,
           "correlation": -0.82,
-          "contribution": 0.09,
-          "effect": "tailwind",
-          "text": "美国高收益利差下跌 1.00bp（-0.21σ），结合当前ρ -0.82，对纳斯达克综合的共振贡献+0.09"
+          "contribution": -0.21,
+          "effect": "headwind",
+          "text": "美国高收益利差上涨 5.00bp（+0.53σ），结合当前ρ -0.82，对纳斯达克综合的共振贡献-0.21"
         },
         {
-          "chain": "实际利率—科技估值链",
-          "driver": "美债10Y实际利率",
-          "driverMove": 2,
-          "driverZ": 0.46,
-          "correlation": 0.39,
-          "contribution": 0.09,
-          "effect": "tailwind",
-          "text": "美债10Y实际利率上涨 2.00bp（+0.46σ），结合当前ρ 0.39，对纳斯达克综合的共振贡献+0.09"
+          "chain": "风险压力共振—纳指链",
+          "driver": "全球风险压力共振指数",
+          "driverMove": 0.35,
+          "driverZ": 0.3,
+          "correlation": -0.57,
+          "contribution": -0.09,
+          "effect": "headwind",
+          "text": "全球风险压力共振指数上涨 0.35点（+0.30σ），结合当前ρ -0.57，对纳斯达克综合的共振贡献-0.09"
         }
       ]
     },
     {
       "id": "shanghai",
       "name": "上证综指",
-      "date": "2026-12-30",
-      "dailyMove": 0.59,
+      "date": "2026-12-31",
+      "dailyMove": 0.76,
       "dailyAttribution": {
         "alignment": "confirming",
-        "netContribution": 0.35,
+        "netContribution": 0.33,
         "alignedDrivers": 1,
         "totalDrivers": 2
       },
@@ -115,12 +115,12 @@
         {
           "chain": "全球股指广度—A股链",
           "driver": "全球股指参与率（剔除上证综指）",
-          "driverMove": 6.67,
-          "driverZ": 0.17,
+          "driverMove": 0,
+          "driverZ": 0.02,
           "correlation": 0.24,
-          "contribution": 0.02,
+          "contribution": 0,
           "effect": "neutral",
-          "text": "全球股指参与率（剔除上证综指）上涨 6.67点（+0.17σ），结合当前ρ 0.24，对上证综指的共振贡献+0.02"
+          "text": "全球股指参与率（剔除上证综指）持平 0.00点（+0.02σ），结合当前ρ 0.24，对上证综指的共振贡献+0.00"
         }
       ]
     }
@@ -132,7 +132,7 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "strong",
-      "signal": -0.88,
+      "signal": -0.89,
       "interpretation": "VIX收益与标普500收益相关性"
     },
     {
@@ -168,7 +168,7 @@
       "right": "euro50",
       "status": "confirming",
       "strength": "strong",
-      "signal": 0.69,
+      "signal": 0.68,
       "interpretation": "标普500与Euro 50收益相关性"
     },
     {
@@ -186,7 +186,7 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "strong",
-      "signal": -0.55,
+      "signal": -0.56,
       "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
     },
     {
@@ -195,7 +195,7 @@
       "right": "sp500",
       "status": "context",
       "strength": "strong",
-      "signal": 0.52,
+      "signal": 0.53,
       "interpretation": "负相关偏传统避险；正相关可能是流动性或通胀共同驱动"
     },
     {
@@ -213,7 +213,7 @@
       "right": "nasdaq",
       "status": "diverging",
       "strength": "medium",
-      "signal": 0.47,
+      "signal": 0.48,
       "interpretation": "2Y收益率日变化与纳指收益相关性"
     },
     {
@@ -222,7 +222,7 @@
       "right": "hangseng",
       "status": "confirming",
       "strength": "medium",
-      "signal": 0.44,
+      "signal": 0.45,
       "interpretation": "上证综指与恒生指数收益相关性"
     },
     {
@@ -233,6 +233,15 @@
       "strength": "medium",
       "signal": 0.42,
       "interpretation": "纳指与BTC收益相关性"
+    },
+    {
+      "title": "全球股指广度—科技股链",
+      "left": "globalbreadth_ex_nasdaq",
+      "right": "nasdaq",
+      "status": "confirming",
+      "strength": "medium",
+      "signal": 0.4,
+      "interpretation": "六大股指上涨参与率变化与纳指后续收益关系"
     },
     {
       "title": "利率—科技股链",
@@ -262,21 +271,12 @@
       "interpretation": "六大股指上涨参与率变化与标普后续收益关系；不是美股成分股上涨家数"
     },
     {
-      "title": "全球股指广度—科技股链",
-      "left": "globalbreadth_ex_nasdaq",
-      "right": "nasdaq",
-      "status": "confirming",
-      "strength": "medium",
-      "signal": 0.38,
-      "interpretation": "六大股指上涨参与率变化与纳指后续收益关系"
-    },
-    {
       "title": "新兴市场HY收益率—美股链",
       "left": "emhyyield",
       "right": "sp500",
       "status": "confirming",
       "strength": "medium",
-      "signal": -0.37,
+      "signal": -0.36,
       "interpretation": "新兴市场HY有效收益率变化与标普后续收益关系"
     },
     {
@@ -294,7 +294,7 @@
       "right": "sp500",
       "status": "confirming",
       "strength": "medium",
-      "signal": 0.29,
+      "signal": 0.31,
       "interpretation": "十项跟踪资产上涨参与率变化与标普后续收益关系"
     },
     {
@@ -334,15 +334,6 @@
       "interpretation": "曲线变陡可来自增长改善或降息预期，需结合利率方向解读"
     },
     {
-      "title": "通胀预期—科技股链",
-      "left": "breakeven10y",
-      "right": "nasdaq",
-      "status": "diverging",
-      "strength": "weak",
-      "signal": 0.21,
-      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
-    },
-    {
       "title": "中国—原油需求链",
       "left": "shanghai",
       "right": "wti",
@@ -350,6 +341,15 @@
       "strength": "weak",
       "signal": -0.2,
       "interpretation": "上证综指与WTI收益相关性；仅作为中国需求高频代理"
+    },
+    {
+      "title": "通胀预期—科技股链",
+      "left": "breakeven10y",
+      "right": "nasdaq",
+      "status": "diverging",
+      "strength": "weak",
+      "signal": 0.2,
+      "interpretation": "10Y盈亏平衡通胀率日变化与纳指收益关系；增长型再通胀时可能反转"
     },
     {
       "title": "政策路径差—美股链",
@@ -424,6 +424,15 @@
       "interpretation": "铜价与标普500收益关系；需区分供给扰动"
     },
     {
+      "title": "5Y5Y通胀预期—科技股链",
+      "left": "forwardinflation5y5y",
+      "right": "nasdaq",
+      "status": "dormant",
+      "strength": "weak",
+      "signal": 0.13,
+      "interpretation": "5Y5Y远期通胀预期变化与纳指后续收益关系"
+    },
+    {
       "title": "圣路易斯金融压力—上证综指链",
       "left": "stlfsi",
       "right": "shanghai",
@@ -458,15 +467,6 @@
       "strength": "weak",
       "signal": 0.12,
       "interpretation": "2Y−EFFR差值变化与纳指后续收益关系"
-    },
-    {
-      "title": "5Y5Y通胀预期—科技股链",
-      "left": "forwardinflation5y5y",
-      "right": "nasdaq",
-      "status": "dormant",
-      "strength": "weak",
-      "signal": 0.12,
-      "interpretation": "5Y5Y远期通胀预期变化与纳指后续收益关系"
     },
     {
       "title": "原油—美股增长链",
@@ -510,8 +510,17 @@
       "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
-      "signal": 0.1,
+      "signal": 0.09,
       "interpretation": "SOFR−EFFR差值变化与纳指后续收益关系"
+    },
+    {
+      "title": "风险压力共振—上证综指链",
+      "left": "riskstress",
+      "right": "shanghai",
+      "status": "dormant",
+      "strength": "weak",
+      "signal": 0.08,
+      "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
     },
     {
       "title": "预期短率成分—纳指链",
@@ -523,13 +532,13 @@
       "interpretation": "10Y恒定期限收益率减Kim–Wright期限溢价的透明代理；不是可直接观测的政策预期"
     },
     {
-      "title": "风险压力共振—上证综指链",
-      "left": "riskstress",
-      "right": "shanghai",
+      "title": "圣路易斯金融压力—纳指链",
+      "left": "stlfsi",
+      "right": "nasdaq",
       "status": "dormant",
       "strength": "weak",
-      "signal": 0.06,
-      "interpretation": "合成指标逐日只使用当时可得数据，并以各分量此前60个观测的波动标准化；正值代表当日风险压力共振增强"
+      "signal": 0.05,
+      "interpretation": "独立官方周度压力指标；零为长期正常水平，正值代表高于平均的金融压力，按发布日期后移后参与检验"
     },
     {
       "title": "金融条件—美股链",
@@ -557,15 +566,6 @@
       "strength": "unavailable",
       "signal": null,
       "interpretation": "铜价与上证综指收益关系；供给冲击时仅作状态线索"
-    },
-    {
-      "title": "圣路易斯金融压力—纳指链",
-      "left": "stlfsi",
-      "right": "nasdaq",
-      "status": "dormant",
-      "strength": "weak",
-      "signal": 0,
-      "interpretation": "独立官方周度压力指标；零为长期正常水平，正值代表高于平均的金融压力，按发布日期后移后参与检验"
     }
   ]
 }
